@@ -828,4 +828,12 @@ async function boot() {
   go("today");
 }
 sb.auth.onAuthStateChange((ev) => { if (ev === 'SIGNED_OUT') { me = null; go('auth'); } });
+// Ny version: när en ny service worker tar över laddas appen om direkt, och vi letar efter uppdateringar varje gång appen öppnas igen.
+if ('serviceWorker' in navigator) {
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (reloaded || view.name === 'session' || view.name === 'paper') return; reloaded = true; location.reload(); });
+  const check = () => navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+  setInterval(check, 30 * 60 * 1000);
+}
 boot();
