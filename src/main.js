@@ -240,6 +240,7 @@ function home() {
       ${schedule}${footer}</div>`;
   }
   const g = greens(), n = CARDS.length, st = streak();
+  const paperCard = PAPER ? (() => { const ch = CHECKS.find(c => c.module_id === MOD.id && c.is_test); return `<div class="card stack" style="gap:8px;border-color:var(--accent)"><h3>Övningsprov på papper</h3><p class="muted" style="font-size:.9rem">${PAPER.parts.map(pt => `Del ${esc(pt.id)}: ${pt.mins} min, ${pt.calc ? 'med räknare' : 'utan räknare'}`).join(' · ')}. Skriv på papper och lämna till en förälder, som rättar.</p>${ch ? `<div class="fb ${ch.status === 'approved' ? 'ok' : ch.status === 'rejected' ? 'no' : 'ok'}"><b>${ch.status === 'pending' ? 'Inlämnat, väntar på rättning' : ch.status === 'approved' ? `Godkänt${ch.max ? ' · ' + ch.score + '/' + ch.max : ''}` : 'Inte godkänt'}</b>${ch.comment ? esc(ch.comment) : ''}</div>` : ''}<button class="btn primary" data-go="paper">${ch ? 'Visa uppgifterna igen' : 'Starta övningsprovet'}</button></div>`; })() : '';
   const sessToday = S.sessions.filter(s => s.d === t && s.type.startsWith('pass')).length;
   const tests = S.sessions.filter(s => s.type === 'test'); const lastTest = tests[tests.length - 1];
   const dl = MOD.exam_date ? daysTo(MOD.exam_date) : null;
@@ -247,7 +248,7 @@ function home() {
   const todo = [
     { ok: sessToday > 0, txt: sessToday > 0 ? 'Dagens pass gjort' : 'Gör dagens pass (15 min)' },
     { ok: g === n, txt: `${g}/${n} kort gröna` },
-    { ok: tests.length > 0, txt: tests.length ? `Övningsprov skrivet (${testScore(lastTest).pct}%)` : 'Skriv övningsprovet dagen före' },
+    PAPER ? { ok: CHECKS.some(c => c.module_id === MOD.id && c.is_test && c.status === 'approved'), txt: CHECKS.some(c => c.module_id === MOD.id && c.is_test) ? 'Övningsprov på papper inlämnat' : 'Skriv övningsprovet på papper dagen före' } : { ok: tests.length > 0, txt: tests.length ? `Övningsprov skrivet (${testScore(lastTest).pct}%)` : 'Skriv övningsprovet dagen före' },
   ];
   return `<div class="stack">
     ${header}${who}
@@ -259,6 +260,7 @@ function home() {
       <div class="muted" style="font-size:.8rem">grå = inte börjat · röd = 1 dag · gul = 2 dagar · grön = kan (rätt 3 olika dagar)</div>
     </div>
     <button class="btn primary" id="start">${sessToday === 0 ? 'Starta dagens pass' : 'Kör ett pass till'} · 15 min</button>
+    ${paperCard}
     <div class="grid2">
       <button class="btn" data-go="flash">Flashcards</button>
       <button class="btn" data-go="quiz">Snabbquiz 10</button>
@@ -541,6 +543,7 @@ function todayView() {
       if (b.dataset.act === 'offline') {
         if (me.role === 'parent') return go('coach');
         const { ev } = planState(); const it = ev.find(i => i.kind === 'offline' && i.moduleId === m.id && b.dataset.k === i.key); if (!it) return go('home');
+        if (it.isTest && PAPER) { pp = null; paperItem = it; return go('paper'); }
         try { await db.submitCheck(student, it); CHECKS = await db.loadChecks(student); toast(it.isTest ? 'Skickat. Lämna pappret till en förälder för rättning.' : 'Skickat till en förälder för godkännande.'); render(); } catch (e) { toast('Kunde inte spara: ' + e.message); }
         return;
       }
@@ -700,13 +703,15 @@ function goals() {
 
 // ---------- PAPPERSDIAGNOS ----------
 let pp = null;
+let paperItem = null; // planpunkten (övningsprov på papper) som lämnas in för rättning
 function paper() {
   if (!PAPER) return home();
   if (!pp) pp = { start: Date.now(), part: 0 };
   const pt = PAPER.parts[pp.part];
   if (!pt) {
     const mins = Math.round((Date.now() - pp.start) / 60000);
-    return `<div class="stack">${topbar('Diagnos')}<div class="card" style="text-align:center"><div class="eyebrow">Klar</div><div class="big num">${mins} min</div><p>Fota alla papper och skicka till mamma eller pappa. Skriv uppgiftsnumret framför varje svar.</p></div><button class="btn primary" id="fin">Lämna in</button></div>` + after(() => { document.getElementById('fin').onclick = async () => { await logSession('test', { score: 0, max: 0, mins, detail: { paper: true } }); pp = null; toast('Inlämnad'); go('today'); }; });
+    const isDiag = MOD.kind === 'diagnos';
+    return `<div class="stack">${topbar(isDiag ? 'Diagnos' : 'Övningsprov')}<div class="card" style="text-align:center"><div class="eyebrow">Klar</div><div class="big num">${mins} min</div><p>${isDiag ? 'Fota alla papper och skicka till mamma eller pappa. Skriv uppgiftsnumret framför varje svar.' : 'Lämna pappret till mamma eller pappa. De rättar och godkänner i appen, och först då räknas provet.'}</p></div><button class="btn primary" id="fin">Lämna in</button></div>` + after(() => { document.getElementById('fin').onclick = async () => { await logSession('test', { score: 0, max: 0, mins, detail: { paper: true } }); if (!isDiag) { try { const it = paperItem || planState().ev.find(x => x.kind === 'offline' && x.isTest && x.moduleId === MOD.id && x.status !== 'done'); if (it) { await db.submitCheck(student, it); CHECKS = await db.loadChecks(student); } } catch (e) { toast('Kunde inte skicka för rättning: ' + e.message); } paperItem = null; } pp = null; toast('Inlämnad'); go('today'); }; });
   }
   const mins = Math.floor((Date.now() - pp.start) / 60000);
   return `<div class="stack"><div class="topbar"><button class="back" id="quit">Avbryt</button><div class="eyebrow">Del ${esc(pt.id)} · ${pt.mins} min · ${pt.calc ? 'räknare ok' : 'utan räknare'}</div><div class="timer num">${mins} min</div></div>
