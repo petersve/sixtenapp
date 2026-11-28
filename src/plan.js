@@ -95,7 +95,7 @@ export function buildItems(mods, results, todayStr, snoozes = []) {
         const offline = paperTest || (!isTest && /papper|pocket|förälder|middagsdiskussion/i.test(it));
         const kind = m.kind === 'diagnos' ? 'paper' : offline ? 'offline' : isTest ? 'test' : 'pass';
         const key = `${m.id}:${p.date}:${kind}:${kind === 'pass' ? passN++ : 0}`;
-        items.push({ key, date: p.date, moduleId: m.id, title: `${m.subject}: ${m.title}`, kind, label: it, isTest: paperTest, examDate: m.exam_date });
+        items.push({ key, date: p.date, moduleId: m.id, title: `${m.subject}: ${m.title}`, kind, label: paperTest ? `📝 ${it} på papper` : it, isTest: paperTest, examDate: m.exam_date });
       }
     }
     if (m.kind === 'diagnos' && !plan.length && m.exam_date) items.push({ key: `${m.id}:${m.exam_date}:paper:0`, date: m.exam_date, moduleId: m.id, title: `${m.subject}: ${m.title}`, kind: 'paper', label: 'Gör diagnosen (40 min)' });
