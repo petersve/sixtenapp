@@ -1564,7 +1564,7 @@
    "lvl": "G",
    "c": "prov-linjer",
    "q": "Gym A kostar 300 kr i startavgift + 50 kr per besök. Gym B kostar 100 kr per besök. a) Skriv en funktion för varje gym. b) När kostar de lika mycket? c) Vilket lönar sig för 10 besök?",
-   "facit": "a) A: y = 50x + 300, B: y = 100x. b) 50x + 300 = 100x → x = 6 besök (900 kr). c) A: 800 kr, B: 1 000 kr, A lönar sig.",
+   "facit": "a) A: y = 50x + 300, B: y = 100x. b) 50x + 300 = 100x → x = 6 besök (600 kr). c) A: 800 kr, B: 1 000 kr, A lönar sig.",
    "check": [
     "Båda funktionerna rätt",
     "x = 6 med uträkning",
