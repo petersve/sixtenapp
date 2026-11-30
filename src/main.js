@@ -64,7 +64,7 @@ function passVerdict(type, secs, auto) {
   const allowed = behind > 0 ? 2 : 1;
   if (countedToday >= allowed) return { counted: false, why: 'first' };
   if (type !== 'pass') return { counted: false, why: 'aborted' };
-  if (todays.filter(x => !(x.detail && x.detail.counted)).length >= MAX_ATTEMPTS) return { counted: false, why: 'attempts' };
+  if (todays.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= MAX_ATTEMPTS) return { counted: false, why: 'attempts' };
   if (countedToday >= 1) { const v = passQuality(); return v.counted ? { counted: true, why: 'catchup' } : v; }
   if (today() >= RULES_V3_FROM) return passQuality();
   if (secs < PASS_MIN_SECS) return { counted: false, why: 'fast' };
@@ -77,7 +77,7 @@ function passQuality() {
   if (auto.total && auto.score / auto.total < PASS_MIN_V3) return { counted: false, why: 'low' };
   return { counted: true, why: '' };
 }
-function passDoneToday() { if (today() < RULES_V2_FROM) return false; const t = S.sessions.filter(x => x.d === today() && x.type === 'pass'); const c = t.filter(x => x.detail && x.detail.counted).length; const allowed = MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 2 : 1; return c >= allowed || t.filter(x => !(x.detail && x.detail.counted)).length >= MAX_ATTEMPTS; }
+function passDoneToday() { if (today() < RULES_V2_FROM) return false; const t = S.sessions.filter(x => x.d === today() && x.type === 'pass'); const c = t.filter(x => x.detail && x.detail.counted).length; const allowed = MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 2 : 1; return c >= allowed || t.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= MAX_ATTEMPTS; }
 async function logSession(type, extra = {}) {
   const s = { d: today(), ts: Date.now(), type, score: sess ? sess.score : extra.score, max: sess ? sess.total : extra.max, mins: sess ? Math.round((Date.now() - sess.start) / 60000) : extra.mins, detail: extra.detail };
   if (sess && type.startsWith('pass')) {
@@ -297,7 +297,7 @@ function sessHeader() {
   const mins = Math.floor((Date.now() - sess.start) / 60000);
   return `<div class="topbar"><button class="back" id="quit">Avbryt</button><div class="timer num">${mins} min</div><div class="muted num" style="font-weight:600">${sess.score}/${sess.total} rätt</div></div>
   <div class="steps">${names.map((n, i) => `<div class="${i < sess.step ? 'done' : i === sess.step ? 'on' : ''}">${n}</div>`).join('')}</div>
-  ${today() >= RULES_V2_FROM && sess.step < 4 ? `<div class="muted" style="font-size:.85rem">${sess.extra ? 'Extra träning: dagens räknade pass i ämnet är redan gjort.' : (today() >= RULES_V3_FROM ? (S.sessions.some(x => x.d === today() && x.type === 'pass' && x.detail && x.detail.counted) ? 'Ta igen: det här passet räknas för en missad punkt om det går igenom. ' : `Försök ${S.sessions.filter(x => x.d === today() && x.type === 'pass' && !(x.detail && x.detail.counted)).length + 1} av ${MAX_ATTEMPTS}. `) + 'Läs varje fråga: svar som kommer för snabbt räknas som gissningar.' : 'Dagens räknade pass. Ta det lugnt: det räknas från 6 min och gäller även om du avbryter.')}</div>` : ''}`;
+  ${today() >= RULES_V2_FROM && sess.step < 4 ? `<div class="muted" style="font-size:.85rem">${sess.extra ? 'Extra träning: dagens räknade pass i ämnet är redan gjort.' : (today() >= RULES_V3_FROM ? (S.sessions.some(x => x.d === today() && x.type === 'pass' && x.detail && x.detail.counted) ? 'Ta igen: det här passet räknas för en missad punkt om det går igenom. ' : `Försök ${S.sessions.filter(x => x.d === today() && x.type === 'pass' && !(x.detail && (x.detail.counted || x.detail.reset))).length + 1} av ${MAX_ATTEMPTS}. `) + 'Läs varje fråga: svar som kommer för snabbt räknas som gissningar.' : 'Dagens räknade pass. Ta det lugnt: det räknas från 6 min och gäller även om du avbryter.')}</div>` : ''}`;
 }
 function session() {
   if (!sess) return home();
