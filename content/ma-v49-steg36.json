@@ -65,6 +65,14 @@
     "Intensiv: provets missar (k och m, värdetabell, lös ut x, procent baklänges, ränta, två linjer)",
     "Intensiv på papper: 12 uppgifter med förälder"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "label": "Ons 2/12",
+   "items": [
+    "Intensiv + repetition: röda och gula kort (baklänges, liten ränta, två linjer)",
+    "Repetition på papper: gör om 8, 9 och 10 från söndagens intensivblad, med förälder"
+   ]
   }
  ],
  "cards": [
@@ -1556,6 +1564,124 @@
     "800 kr"
    ],
    "exp": "300 + 50·10 = 800, B kostar 1 000."
+  },
+  {
+   "id": "pi26",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter en höjning med 20 % kostar en jacka 960 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "800",
+    "800 kr"
+   ],
+   "exp": "960 / 1,2 = 800. Kontroll: 800 · 1,2 = 960."
+  },
+  {
+   "id": "pi27",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Efter 25 % höjning kostar något 500 kr. Hur räknar du priset innan?",
+   "opts": [
+    "500 · 1,25",
+    "500 / 1,25",
+    "500 · 0,75",
+    "500 − 25"
+   ],
+   "ans": 1,
+   "exp": "Priset innan · 1,25 = 500, alltså dela: 500 / 1,25 = 400."
+  },
+  {
+   "id": "pi28",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter 10 % rabatt kostar en tröja 450 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "500",
+    "500 kr"
+   ],
+   "exp": "450 / 0,9 = 500."
+  },
+  {
+   "id": "pi29",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förändringsfaktorn vid 1,5 % ränta per år?",
+   "acc": [
+    "1,015",
+    "1.015"
+   ],
+   "exp": "1 + 0,015 = 1,015, inte 1,5."
+  },
+  {
+   "id": "pi30",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "5 000 kr med 1,5 % ränta i 3 år. Vilken uträkning?",
+   "opts": [
+    "5 000 · 1,5³",
+    "5 000 · 1,015³",
+    "5 000 · 1,15³",
+    "5 000 · 0,015 · 3"
+   ],
+   "ans": 1,
+   "exp": "1,5 % → 1,015. Upphöjt till 3 för 3 år. ≈ 5 228 kr."
+  },
+  {
+   "id": "pi31",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Någon räknar 5 000 · 1,5³ ≈ 16 875 kr för 1,5 % ränta i 3 år. Vad är fel?",
+   "opts": [
+    "Inget",
+    "Faktorn ska vara 1,015, pengar växer inte 50 % per år",
+    "Det ska vara gånger 3",
+    "Det ska vara 0,15"
+   ],
+   "ans": 1,
+   "exp": "Kolla rimligheten: 1,5 % är litet, så svaret ska vara lite mer än 5 000."
+  },
+  {
+   "id": "pi32",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hyrcykel A: 40 kr + 10 kr/timme. B: 20 kr/timme. Efter hur många timmar kostar de lika?",
+   "acc": [
+    "4"
+   ],
+   "exp": "10x + 40 = 20x → 40 = 10x → x = 4."
+  },
+  {
+   "id": "pi33",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Hur hittar du när två alternativ kostar lika mycket?",
+   "opts": [
+    "Lägg ihop funktionerna",
+    "Sätt funktionerna lika och lös ut x",
+    "Jämför bara m",
+    "Jämför bara k"
+   ],
+   "ans": 1,
+   "exp": "Skriv båda som y = kx + m, sätt dem lika, lös ut x."
+  },
+  {
+   "id": "pi34",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "A: y = 15x + 60. B: y = 25x. När kostar de lika? (x)",
+   "acc": [
+    "6"
+   ],
+   "exp": "15x + 60 = 25x → 60 = 10x → x = 6."
   }
  ],
  "boss": [
@@ -1857,5 +1983,6 @@
     ]
    }
   ]
- }
+ },
+ "exam_date": "2026-12-03"
 }
