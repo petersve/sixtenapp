@@ -50,15 +50,6 @@
    "ex": "Kol-12: 6 protoner, 6 neutroner. Uran-235: 92 protoner, 143 neutroner."
   },
   {
-   "id": "halv",
-   "lvl": "H",
-   "t": "Omtenta",
-   "q": "Vad är halveringstid?",
-   "a": "Tiden det tar tills hälften av de radioaktiva atomerna har sönderfallit. Kol-14 har ungefär 5 730 års halveringstid.",
-   "why": "Efter 1 halveringstid är hälften kvar, efter 2 en fjärdedel, efter 3 en åttondel.",
-   "ex": "100 g kol-14 → 50 g efter 5 730 år → 25 g efter 11 460 år."
-  },
-  {
    "id": "skal",
    "lvl": "G",
    "t": "Atomen",
@@ -1443,48 +1434,6 @@
     "143"
    ],
    "exp": "235 − 92 = 143."
-  },
-  {
-   "id": "ot20",
-   "c": "halv",
-   "lvl": "G",
-   "type": "txt",
-   "q": "Halveringstid 10 år. Hur många gram av 80 g är kvar efter 20 år?",
-   "acc": [
-    "20",
-    "20 g"
-   ],
-   "exp": "80 → 40 → 20."
-  },
-  {
-   "id": "ot21",
-   "c": "halv",
-   "lvl": "G",
-   "type": "mc",
-   "q": "Vad betyder halveringstid?",
-   "opts": [
-    "Tiden tills allt sönderfallit",
-    "Tiden tills hälften sönderfallit",
-    "Halva livslängden för en människa",
-    "Tiden tills strålningen fördubblas"
-   ],
-   "ans": 1,
-   "exp": "Hälften av atomerna kvar."
-  },
-  {
-   "id": "ot22",
-   "c": "halv",
-   "lvl": "G",
-   "type": "mc",
-   "q": "Ungefär vilken halveringstid har kol-14?",
-   "opts": [
-    "57 år",
-    "5 730 år",
-    "573 000 år",
-    "5,7 år"
-   ],
-   "ans": 1,
-   "exp": "Ungefär 5 730 år."
   }
  ],
  "boss": [
