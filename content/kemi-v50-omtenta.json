@@ -5,40 +5,22 @@
  "exam_date": "2026-12-10",
  "cards": [
   {
-   "id": "ps-valens",
-   "lvl": "G",
-   "t": "Omtenta",
-   "q": "Hur ser du i periodiska systemet hur många valenselektroner och skal en atom har?",
-   "a": "Grupp 1 = 1, grupp 2 = 2, grupp 13 = 3, 14 = 4, 15 = 5, 16 = 6, 17 = 7, grupp 18 = 8 (helium 2). Periodens nummer (raden) = antal skal.",
-   "why": "Gruppen (kolumnen) ger valenselektronerna, perioden (raden) ger antalet skal.",
-   "ex": "Syre: grupp 16, period 2 → 6 valenselektroner, 2 skal (2,6). Natrium: grupp 1, period 3 → 2,8,1."
-  },
-  {
    "id": "jonladd",
    "lvl": "G",
    "t": "Omtenta",
    "q": "Vilken laddning får jonerna av Na, Mg, Al, O och Cl?",
    "a": "Na⁺, Mg²⁺, Al³⁺ (metaller lämnar elektroner → positiva). O²⁻, Cl⁻ (icke-metaller tar upp → negativa).",
    "why": "Atomen vill få fullt yttersta skal. Det är lättast att lämna få elektroner eller ta upp få elektroner. Laddningen = antal lämnade (+) eller upptagna (−).",
-   "ex": "Ca har 2 valenselektroner → Ca²⁺. S behöver 2 → S²⁻."
+   "ex": "NaCl: Na⁺ och Cl⁻. MgO: Mg²⁺ och O²⁻. MgCl₂: Mg²⁺ och två Cl⁻."
   },
   {
    "id": "vilkenbind",
    "lvl": "G",
    "t": "Omtenta",
    "q": "Hur vet du vilken bindning det blir?",
-   "a": "Metall + icke-metall → jonbindning (NaCl, MgO). Icke-metall + icke-metall → elektronparbindning (H₂O, CO₂, O₂). Metall + metall → metallbindning (koppar, järn).",
+   "a": "Metall + icke-metall → jonbindning (NaCl, MgO, MgCl₂). Icke-metall + icke-metall → elektronparbindning (H₂, O₂, N₂). Metall + metall → metallbindning (t.ex. koppar, järn).",
    "why": "Metaller vill lämna elektroner, icke-metaller vill ta upp. Två icke-metaller vill båda ta upp, så de delar i stället.",
-   "ex": "HCl: båda icke-metaller → elektronparbindning. KBr: metall + icke-metall → jonbindning."
-  },
-  {
-   "id": "h2o",
-   "lvl": "G",
-   "t": "Omtenta",
-   "q": "Hur binder atomerna i vatten, H₂O?",
-   "a": "Syre har 6 valenselektroner och behöver 2 till. Det delar ett elektronpar med varje väteatom: två enkelbindningar, H—O—H. Syre har också två fria elektronpar.",
-   "why": "Elektronparbindning: båda atomerna får fullt yttersta skal genom att dela. Väte får 2 (som helium), syre får 8.",
-   "ex": "Metan CH₄: kol delar ett par med vart och ett av fyra väten."
+   "ex": "Na + Cl → jonbindning. H + H → elektronparbindning. En kopparbit → metallbindning."
   },
   {
    "id": "isotopnr",
@@ -1179,54 +1161,6 @@
    "exp": "Koppar är en metall → metallbindning."
   },
   {
-   "id": "ot1",
-   "c": "ps-valens",
-   "lvl": "G",
-   "type": "txt",
-   "q": "Hur många valenselektroner har syre (grupp 16)?",
-   "acc": [
-    "6"
-   ],
-   "exp": "Grupp 16 → 6."
-  },
-  {
-   "id": "ot2",
-   "c": "ps-valens",
-   "lvl": "G",
-   "type": "txt",
-   "q": "Hur många skal har natrium (period 3)?",
-   "acc": [
-    "3"
-   ],
-   "exp": "Period 3 → 3 skal: 2,8,1."
-  },
-  {
-   "id": "ot3",
-   "c": "ps-valens",
-   "lvl": "G",
-   "type": "mc",
-   "q": "Klor står i grupp 17, period 3. Elektronfördelning?",
-   "opts": [
-    "2,8,7",
-    "2,7",
-    "7,8,2",
-    "2,8,8"
-   ],
-   "ans": 0,
-   "exp": "3 skal, 7 i yttersta: 2,8,7."
-  },
-  {
-   "id": "ot4",
-   "c": "ps-valens",
-   "lvl": "G",
-   "type": "txt",
-   "q": "Hur många valenselektroner har magnesium (grupp 2)?",
-   "acc": [
-    "2"
-   ],
-   "exp": "Grupp 2 → 2."
-  },
-  {
    "id": "ot5",
    "c": "jonladd",
    "lvl": "G",
@@ -1306,7 +1240,7 @@
    "c": "vilkenbind",
    "lvl": "G",
    "type": "mc",
-   "q": "Vilken bindning finns i CO₂?",
+   "q": "Vilken bindning finns i en syremolekyl, O₂?",
    "opts": [
     "Jonbindning",
     "Metallbindning",
@@ -1314,7 +1248,7 @@
     "Vätebindning"
    ],
    "ans": 2,
-   "exp": "Två icke-metaller delar elektronpar."
+   "exp": "Två icke-metaller delar elektronpar (dubbelbindning)."
   },
   {
    "id": "ot11",
@@ -1345,47 +1279,6 @@
    ],
    "ans": 2,
    "exp": "Mg är metall, O icke-metall."
-  },
-  {
-   "id": "ot13",
-   "c": "h2o",
-   "lvl": "G",
-   "type": "txt",
-   "q": "Hur många elektronpar delar syre totalt i H₂O?",
-   "acc": [
-    "2"
-   ],
-   "exp": "Ett med varje väte."
-  },
-  {
-   "id": "ot14",
-   "c": "h2o",
-   "lvl": "G",
-   "type": "mc",
-   "q": "Varför binder syre till exakt två väten?",
-   "opts": [
-    "Syre har 2 skal",
-    "Syre behöver 2 elektroner till för fullt skal",
-    "Väte har 2 elektroner",
-    "Vatten är flytande"
-   ],
-   "ans": 1,
-   "exp": "6 + 2 = 8 i yttersta skalet."
-  },
-  {
-   "id": "ot15",
-   "c": "h2o",
-   "lvl": "G",
-   "type": "mc",
-   "q": "Vilken bindning finns mellan O och H i vatten?",
-   "opts": [
-    "Jonbindning",
-    "Elektronparbindning",
-    "Metallbindning",
-    "Ingen bindning"
-   ],
-   "ans": 1,
-   "exp": "Två icke-metaller som delar."
   },
   {
    "id": "ot16",
@@ -1441,8 +1334,8 @@
    "id": "ob1",
    "lvl": "G",
    "c": "vilkenbind",
-   "q": "Förklara vilken bindning som finns i a) NaCl b) H₂O c) en järnspik. Motivera med vad som händer med elektronerna.",
-   "facit": "a) Jonbindning: Na lämnar 1 elektron till Cl, Na⁺ och Cl⁻ dras till varandra. b) Elektronparbindning: O delar ett elektronpar med varje H. c) Metallbindning: fria elektroner rör sig mellan positiva metalljoner.",
+   "q": "Förklara vilken bindning som finns i a) NaCl b) H₂ c) en järnspik. Motivera med vad som händer med elektronerna.",
+   "facit": "a) Jonbindning: Na lämnar 1 elektron till Cl, Na⁺ och Cl⁻ dras till varandra. b) Elektronparbindning: de två väteatomerna delar ett elektronpar. c) Metallbindning: fria elektroner rör sig mellan positiva metalljoner.",
    "check": [
     "Rätt bindning på alla tre",
     "Beskriver elektronerna i varje fall",
@@ -1560,7 +1453,6 @@
  ],
  "test": {
   "part1": [
-   "ot1",
    "ot5",
    "ot9",
    "ot10",
