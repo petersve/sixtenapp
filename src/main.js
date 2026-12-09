@@ -56,16 +56,18 @@ function greens() { return CARDS.filter(c => mastery(c.id) === 3).length; }
 function streak() { const days = new Set(S.sessions.map(s => s.d)); let n = 0; const d = new Date(); for (let i = 0; i < 10; i++) { const k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); if (days.has(k)) n++; else if (i > 0) break; d.setDate(d.getDate() - 1); } return n; }
 // Regler från 30/10: första passet per ämne och dag är det som räknas (även om det avbryts),
 // minst 6 minuter och minst 60 % rätt på frågorna appen rättar. Bossen rättar man själv och räknas inte i procenten.
+/* Antal räknade pass som får göras idag i modulen: 1, 2 om eleven ligger efter, eller fler om planen har flera pass idag (t.ex. inför omtenta). Försöken skalar med. */
+function passesAllowedToday() { if (!MOD) return 1; const ev = planState().ev; const planned = ev.filter(i => i.moduleId === MOD.id && i.kind === 'pass' && i.date === today()).length; return Math.max(backlog(ev, MOD.id, today()) > 0 ? 2 : 1, planned); }
+function attemptsAllowedToday() { return MAX_ATTEMPTS + Math.max(0, passesAllowedToday() - (MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 2 : 1)); }
 function passVerdict(type, secs, auto) {
   if (today() < RULES_V2_FROM) return { counted: type === 'pass' && (!auto.total || auto.score / auto.total >= PASS_MIN), why: type === 'pass' && auto.total && auto.score / auto.total < PASS_MIN ? 'low' : '' };
   const todays = S.sessions.filter(x => x.d === today() && x.type === 'pass'); /* avbrutna pass räknas inte som försök */
   const countedToday = todays.filter(x => x.detail && x.detail.counted).length;
-  const behind = MOD ? backlog(planState().ev, MOD.id, today()) : 0; /* ligger efter → ett extra räknat pass per dag för att ta igen */
-  const allowed = behind > 0 ? 2 : 1;
+  const allowed = passesAllowedToday(); /* ligger efter eller flera pass planerade idag → fler räknade pass */
   if (countedToday >= allowed) return { counted: false, why: 'first' };
   if (type !== 'pass') return { counted: false, why: 'aborted' };
-  if (todays.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= MAX_ATTEMPTS) return { counted: false, why: 'attempts' };
-  if (countedToday >= 1) { const v = passQuality(); return v.counted ? { counted: true, why: 'catchup' } : v; }
+  if (todays.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= attemptsAllowedToday()) return { counted: false, why: 'attempts' };
+  if (countedToday >= 1) { const v = passQuality(); return v.counted ? { counted: true, why: MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 'catchup' : '' } : v; }
   if (today() >= RULES_V3_FROM) return passQuality();
   if (secs < PASS_MIN_SECS) return { counted: false, why: 'fast' };
   if (auto.total && auto.score / auto.total < PASS_MIN) return { counted: false, why: 'low' };
@@ -77,7 +79,7 @@ function passQuality() {
   if (auto.total && auto.score / auto.total < PASS_MIN_V3) return { counted: false, why: 'low' };
   return { counted: true, why: '' };
 }
-function passDoneToday() { if (today() < RULES_V2_FROM) return false; const t = S.sessions.filter(x => x.d === today() && x.type === 'pass'); const c = t.filter(x => x.detail && x.detail.counted).length; const allowed = MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 2 : 1; return c >= allowed || t.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= MAX_ATTEMPTS; }
+function passDoneToday() { if (today() < RULES_V2_FROM) return false; const t = S.sessions.filter(x => x.d === today() && x.type === 'pass'); const c = t.filter(x => x.detail && x.detail.counted).length; const allowed = passesAllowedToday(); return c >= allowed || t.filter(x => !(x.detail && (x.detail.counted || x.detail.reset))).length >= attemptsAllowedToday(); }
 async function logSession(type, extra = {}) {
   const s = { d: today(), ts: Date.now(), type, score: sess ? sess.score : extra.score, max: sess ? sess.total : extra.max, mins: sess ? Math.round((Date.now() - sess.start) / 60000) : extra.mins, detail: extra.detail };
   if (sess && type.startsWith('pass')) {
@@ -297,7 +299,7 @@ function sessHeader() {
   const mins = Math.floor((Date.now() - sess.start) / 60000);
   return `<div class="topbar"><button class="back" id="quit">Avbryt</button><div class="timer num">${mins} min</div><div class="muted num" style="font-weight:600">${sess.score}/${sess.total} rätt</div></div>
   <div class="steps">${names.map((n, i) => `<div class="${i < sess.step ? 'done' : i === sess.step ? 'on' : ''}">${n}</div>`).join('')}</div>
-  ${today() >= RULES_V2_FROM && sess.step < 4 ? `<div class="muted" style="font-size:.85rem">${sess.extra ? 'Extra träning: dagens räknade pass i ämnet är redan gjort.' : (today() >= RULES_V3_FROM ? (S.sessions.some(x => x.d === today() && x.type === 'pass' && x.detail && x.detail.counted) ? 'Ta igen: det här passet räknas för en missad punkt om det går igenom. ' : `Försök ${S.sessions.filter(x => x.d === today() && x.type === 'pass' && !(x.detail && (x.detail.counted || x.detail.reset))).length + 1} av ${MAX_ATTEMPTS}. `) + 'Läs varje fråga: svar som kommer för snabbt räknas som gissningar.' : 'Dagens räknade pass. Ta det lugnt: det räknas från 6 min och gäller även om du avbryter.')}</div>` : ''}`;
+  ${today() >= RULES_V2_FROM && sess.step < 4 ? `<div class="muted" style="font-size:.85rem">${sess.extra ? 'Extra träning: dagens räknade pass i ämnet är redan gjort.' : (today() >= RULES_V3_FROM ? (S.sessions.some(x => x.d === today() && x.type === 'pass' && x.detail && x.detail.counted) ? (MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 'Ta igen: det här passet räknas för en missad punkt om det går igenom. ' : `Pass ${S.sessions.filter(x => x.d === today() && x.type === 'pass' && x.detail && x.detail.counted).length + 1} av ${passesAllowedToday()} idag. `) : `Försök ${S.sessions.filter(x => x.d === today() && x.type === 'pass' && !(x.detail && (x.detail.counted || x.detail.reset))).length + 1} av ${attemptsAllowedToday()}. `) + 'Läs varje fråga: svar som kommer för snabbt räknas som gissningar.' : 'Dagens räknade pass. Ta det lugnt: det räknas från 6 min och gäller även om du avbryter.')}</div>` : ''}`;
 }
 function session() {
   if (!sess) return home();
