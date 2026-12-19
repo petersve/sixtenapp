@@ -129,7 +129,7 @@ function logView() {
     else continue;
     const sc = a && a.total ? `${a.score}/${a.total}` : s.max ? `${s.score}/${s.max}` : '';
     const pct = a && a.total ? Math.round(a.score / a.total * 100) : s.max ? Math.round(s.score / s.max * 100) : null;
-    rows.push({ d: s.d, at: s.at || s.d, subj: m.subject || '', title: m.title || '', kind, tone, sc, pct, secs: det.secs });
+    rows.push({ d: s.d, at: s.at || s.d, subj: m.subject || '', title: m.title || '', kind, tone, sc, pct, secs: det.secs || (s.mins ? s.mins * 60 : 0) });
   }
   for (const r of REVIEWS) { const l = LECTURES.find(x => x.id === r.lecture_id); rows.push({ d: r.day, at: r.day + 'T23:59', subj: (l && l.subject) || 'Lektion', title: l ? l.title : 'Lektion', kind: 'Lektionsfrågor', tone: 'good', sc: `${r.score}/${r.max}`, pct: r.max ? Math.round(r.score / r.max * 100) : null }); }
   for (const c of CHECKS) { const m = modOf(c.module_id); rows.push({ d: c.submitted_day, at: c.submitted_at || c.submitted_day, subj: m.subject || '', title: c.label, kind: c.status === 'approved' ? 'Godkänd övning' : c.status === 'rejected' ? 'Inte godkänd' : 'Väntar på rättning', tone: c.status === 'approved' ? 'good' : c.status === 'rejected' ? 'bad' : 'mid', sc: c.max ? `${c.score}/${c.max}` : '', pct: c.max ? Math.round(c.score / c.max * 100) : null }); }
@@ -138,15 +138,27 @@ function logView() {
   const byDay = new Map(); for (const r of shown) { if (!byDay.has(r.d)) byDay.set(r.d, []); byDay.get(r.d).push(r); }
   const ws = weekStart(today()); const week = rows.filter(r => r.d >= ws);
   const nCounted = week.filter(r => r.kind === 'Räknat pass').length, nExtra = week.filter(r => r.kind === 'Extra träning').length;
+  /* aktiv tid i appen: summeras per dag och vecka, mål 30 min per dag */
+  const DAY_GOAL = 30;
+  const secsOn = d => rows.filter(r => r.d === d && (filt === 'alla' || r.subj === filt)).reduce((t, r) => t + (r.secs || 0), 0);
+  const fmtMin = sec => { const m = Math.round(sec / 60); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; };
+  const wdays = [...Array(7)].map((_, i) => addD(ws, i));
+  const wsecs = wdays.map(secsOn), weekSecs = wsecs.reduce((a, b) => a + b, 0);
+  const barMax = Math.max(DAY_GOAL * 60, ...wsecs);
+  const bars = `<div class="row" style="gap:6px;align-items:flex-end;height:96px;position:relative;margin-top:6px;flex-wrap:nowrap">
+      <div style="position:absolute;left:0;right:0;bottom:${Math.round(DAY_GOAL * 60 / barMax * 78) + 18}px;border-top:1px dashed var(--muted);opacity:.6"></div>
+      ${wdays.map((d, i) => { const sec = wsecs[i], h = Math.round(sec / barMax * 78); const ok = sec >= DAY_GOAL * 60; return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;justify-content:flex-end;height:100%"><div class="num muted" style="font-size:.7rem">${sec ? Math.round(sec / 60) : ''}</div><div style="width:100%;max-width:28px;height:${Math.max(sec ? 3 : 0, h)}px;border-radius:4px;background:${ok ? 'var(--good)' : sec ? 'var(--mid)' : 'var(--line)'}"></div><div class="muted" style="font-size:.72rem;${d === today() ? 'font-weight:700;color:var(--fg)' : ''}">${['M', 'T', 'O', 'T', 'F', 'L', 'S'][i]}</div></div>`; }).join('')}</div>`;
   const dayLabel = d => d === today() ? 'Idag' : d === addD(today(), -1) ? 'Igår' : new Date(d + 'T00:00:00').toLocaleDateString('sv-SE', { weekday: 'long', day: 'numeric', month: 'short' });
   const tm = at => (String(at).length > 10 ? new Date(at).toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit' }) : '');
   return `<div class="stack">
     <div class="topbar" style="padding-bottom:4px"><div><div class="eyebrow">Allt du gjort</div><h1>Logg</h1></div></div>
     <div class="card stack" style="gap:6px"><h3>Den här veckan</h3>
-      <div class="row" style="gap:18px"><div><div class="big num" style="font-size:2.2rem;color:var(--good)">${nCounted}</div><div class="muted" style="font-size:.85rem">räknade pass</div></div><div><div class="big num" style="font-size:2.2rem;color:var(--mid)">${nExtra}</div><div class="muted" style="font-size:.85rem">extra träning</div></div></div>
-      <p class="muted" style="font-size:.9rem"><span class="light green" style="width:10px;height:10px"></span> <b>Räknat pass</b> = bockas av i planen (2 försök per ämne och dag). <span class="light yellow" style="width:10px;height:10px"></span> <b>Extra träning</b> = efter dagens räknade pass. Sparas och gör korten starkare, men bockar inte av något.</p></div>
+      <div class="row" style="gap:18px"><div><div class="big num" style="font-size:2.2rem">${fmtMin(weekSecs)}</div><div class="muted" style="font-size:.85rem">aktiv tid${filt === 'alla' ? '' : ' i ' + esc(filt)}</div></div><div><div class="big num" style="font-size:2.2rem;color:var(--good)">${nCounted}</div><div class="muted" style="font-size:.85rem">räknade pass</div></div><div><div class="big num" style="font-size:2.2rem;color:var(--mid)">${nExtra}</div><div class="muted" style="font-size:.85rem">extra träning</div></div></div>
+      ${bars}
+      <p class="muted" style="font-size:.85rem">Minuter per dag i appen. Streckad linje = målet ${DAY_GOAL} min. Grön stapel = målet nått. Tiden räknas från att passet startar tills det är klart, så snabbklickade pass syns direkt som korta.</p>
+      <p class="muted" style="font-size:.9rem"><span class="light green" style="width:10px;height:10px"></span> <b>Räknat pass</b> = bockas av i planen (fler när planen har flera pass samma dag). <span class="light yellow" style="width:10px;height:10px"></span> <b>Extra träning</b> = efter dagens räknade pass. Sparas och gör korten starkare, men bockar inte av något.</p></div>
     <div class="row" style="gap:6px;flex-wrap:wrap">${['alla', ...subjects].map(s => `<button class="btn small ${s === filt ? 'primary' : ''}" data-subj="${esc(s)}">${s === 'alla' ? 'Alla' : esc(s)}</button>`).join('')}</div>
-    ${byDay.size ? [...byDay].map(([d, rs]) => `<div class="card stack" style="gap:0"><h3 style="text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--fg);margin-bottom:6px">${esc(dayLabel(d))}</h3>
+    ${byDay.size ? [...byDay].map(([d, rs]) => `<div class="card stack" style="gap:0"><div class="row" style="justify-content:space-between;align-items:baseline;margin-bottom:6px"><h3 style="text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--fg)">${esc(dayLabel(d))}</h3><span class="num" style="font-size:.9rem;${secsOn(d) >= DAY_GOAL * 60 ? 'color:var(--good);font-weight:700' : 'color:var(--muted)'}">${fmtMin(secsOn(d))}${secsOn(d) >= DAY_GOAL * 60 ? ' ✓' : ` av ${DAY_GOAL}`}</span></div>
       ${rs.map(r => `<div class="row" style="justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid var(--line);flex-wrap:nowrap;gap:10px"><div class="row" style="gap:10px;flex-wrap:nowrap;min-width:0"><span class="light ${r.tone === 'good' ? 'green' : r.tone === 'mid' ? 'yellow' : r.tone === 'bad' ? 'red' : ''}" style="width:12px;height:12px;flex:none"></span><span style="min-width:0"><b>${esc(r.kind)}</b> <span class="muted">· ${esc(r.subj)}</span><br><span class="muted" style="font-size:.85rem">${tm(r.at)}${r.secs ? ' · ' + (r.secs >= 60 ? Math.round(r.secs / 60) + ' min' : r.secs + ' s') : ''} · ${esc(r.title)}</span></span></div><div class="num" style="text-align:right;flex:none">${r.sc ? `<b>${r.sc}</b>` : ''}${r.pct !== null && r.pct !== undefined ? `<div class="muted" style="font-size:.8rem">${r.pct} %</div>` : ''}</div></div>`).join('')}</div>`).join('') : '<div class="card"><p class="muted">Inget gjort ännu.</p></div>'}
   </div>` + after(() => { document.querySelectorAll('[data-subj]').forEach(b => b.onclick = () => go('log', { subj: b.dataset.subj })); });
 }

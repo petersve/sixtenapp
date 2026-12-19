@@ -8,21 +8,24 @@
    "date": "2026-12-21",
    "label": "Mån 21/12",
    "items": [
-    "Pass 1: uttryck, förenkla och räkneordning"
+    "Pass 1a: förenkla och räkneordning",
+    "Pass 1b: negativa tal och bråk"
    ]
   },
   {
    "date": "2026-12-22",
    "label": "Tis 22/12",
    "items": [
-    "Pass 2: parenteser och ställa upp uttryck"
+    "Pass 2a: parenteser och ställa upp uttryck",
+    "Pass 2b: procent, potenser och roten ur"
    ]
   },
   {
    "date": "2026-12-23",
    "label": "Ons 23/12",
    "items": [
-    "Pass 3: ekvationer steg för steg"
+    "Pass 3a: ekvationer steg för steg",
+    "Pass 3b: enheter och tid"
    ]
   },
   {
@@ -36,28 +39,32 @@
    "date": "2026-12-28",
    "label": "Mån 28/12",
    "items": [
-    "Pass 4: ekvationer med x på båda sidor och parenteser"
+    "Pass 4a: x på båda sidor och parenteser",
+    "Pass 4b: förhållanden, olikheter och grundpotens"
    ]
   },
   {
    "date": "2026-12-29",
    "label": "Tis 29/12",
    "items": [
-    "Pass 5: mönster och formler"
+    "Pass 5a: mönster och NP-teknik",
+    "Pass 5b: rimlighet och formler"
    ]
   },
   {
    "date": "2026-12-30",
    "label": "Ons 30/12",
    "items": [
-    "Pass 6: NP-teknik + repetition procent och funktioner"
+    "Pass 6a: svårare ekvationer (C/A)",
+    "Pass 6b: repetition procent och funktioner"
    ]
   },
   {
    "date": "2027-01-02",
    "label": "Lör 2/1",
    "items": [
-    "Pass 7: blandat, röda kort"
+    "Pass 7a: blandat, röda kort",
+    "Pass 7b: blandat, röda kort"
    ]
   },
   {
@@ -97,6 +104,33 @@
    "ex": "20 − 3 · 4 = 20 − 12 = 8, inte 17 · 4."
   },
   {
+   "id": "neg-tal",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Hur räknar du −3 − 5 och (−4) · (−2)?",
+   "a": "−3 − 5 = −8 (längre ner på tallinjen). (−4) · (−2) = 8: minus gånger minus blir plus.",
+   "why": "Plus/minus: tänk tallinje eller termometer. Gånger/delat: lika tecken ger plus, olika ger minus.",
+   "ex": "−6 + 10 = 4. 12 / (−3) = −4."
+  },
+  {
+   "id": "brak-addera",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Hur räknar du 1/2 + 1/3?",
+   "a": "Gör lika nämnare: 1/2 = 3/6 och 1/3 = 2/6. 3/6 + 2/6 = 5/6.",
+   "why": "Man kan bara lägga ihop bråk med samma nämnare. Hitta ett tal som båda nämnarna går jämnt upp i.",
+   "ex": "3/4 − 1/2 = 3/4 − 2/4 = 1/4."
+  },
+  {
+   "id": "brak-del",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Vad är 3/4 av 60?",
+   "a": "60 / 4 = 15 (en fjärdedel). 3 · 15 = 45.",
+   "why": "Dela med nämnaren, gånger täljaren.",
+   "ex": "2/5 av 30 = 30 / 5 · 2 = 12."
+  },
+  {
    "id": "alg-parentes",
    "lvl": "G",
    "t": "Algebra",
@@ -122,6 +156,33 @@
    "a": "200 kr är fast avgift (betalas en gång). 50 kr betalas per besök. x är antal besök.",
    "why": "Talet utan x är fast. Talet framför x ändras med antalet. Samma som m och k i y = kx + m.",
    "ex": "Taxi 45 + 12x: 45 kr start, 12 kr per km."
+  },
+  {
+   "id": "dec-brak-proc",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Skriv 1/4 som decimaltal och procent.",
+   "a": "1/4 = 0,25 = 25 %.",
+   "why": "Kunna utantill: 1/2 = 0,5 = 50 %, 1/4 = 0,25 = 25 %, 3/4 = 0,75 = 75 %, 1/5 = 0,2 = 20 %, 1/10 = 0,1 = 10 %.",
+   "ex": "0,6 = 60 % = 3/5."
+  },
+  {
+   "id": "potens",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Vad är 2³, 10⁴ och 5²?",
+   "a": "2³ = 2 · 2 · 2 = 8. 10⁴ = 10 000. 5² = 25.",
+   "why": "Exponenten säger hur många gånger basen multipliceras med sig själv. Inte 2 · 3.",
+   "ex": "3² + 4² = 9 + 16 = 25."
+  },
+  {
+   "id": "kvadratrot",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Vad är √49 och √(9 + 16)?",
+   "a": "√49 = 7 eftersom 7 · 7 = 49. √(9 + 16) = √25 = 5.",
+   "why": "Roten ur frågar: vilket tal gånger sig självt blir detta? Räkna det som står under rottecknet först.",
+   "ex": "√100 = 10. √81 = 9."
   },
   {
    "id": "ekv-vad",
@@ -151,6 +212,33 @@
    "ex": "x/5 − 1 = 3 → x/5 = 4 → x = 20."
   },
   {
+   "id": "enheter-langd",
+   "lvl": "G",
+   "t": "Enheter",
+   "q": "Hur många cm är 3,5 m? Hur många m är 2,4 km?",
+   "a": "3,5 m = 350 cm (gånger 100). 2,4 km = 2 400 m (gånger 1 000).",
+   "why": "km → m: ·1 000. m → cm: ·100. cm → mm: ·10. Åt andra hållet delar du.",
+   "ex": "45 cm = 0,45 m."
+  },
+  {
+   "id": "enheter-volym",
+   "lvl": "G",
+   "t": "Enheter",
+   "q": "Hur många liter är 1 dm³? Hur många ml är 0,75 l?",
+   "a": "1 dm³ = 1 liter. 0,75 l = 750 ml.",
+   "why": "1 liter = 10 dl = 100 cl = 1 000 ml. 1 dm³ = 1 l och 1 cm³ = 1 ml.",
+   "ex": "2 500 cm³ = 2,5 l."
+  },
+  {
+   "id": "tid-dec",
+   "lvl": "G",
+   "t": "Enheter",
+   "q": "Hur många minuter är 1,5 h och 0,25 h?",
+   "a": "1,5 h = 90 min. 0,25 h = 15 min (en fjärdedels timme).",
+   "why": "Timmar i decimalform: gånger 60 för minuter. 0,5 h är 30 min, inte 50.",
+   "ex": "2,2 h = 2 h 12 min (0,2 · 60 = 12)."
+  },
+  {
    "id": "ekv-bada",
    "lvl": "G",
    "t": "Ekvationer",
@@ -169,13 +257,40 @@
    "ex": "3(x − 2) = 15 → x − 2 = 5 → x = 7."
   },
   {
-   "id": "ekv-text",
-   "lvl": "H",
+   "id": "formel",
+   "lvl": "G",
+   "t": "Formler",
+   "q": "Sträcka = hastighet · tid. Hur långt kommer du på 2,5 h i 80 km/h? Hur länge tar 240 km?",
+   "a": "s = 80 · 2,5 = 200 km. Tid = sträcka / hastighet = 240 / 80 = 3 h.",
+   "why": "Sätt in det du vet i formeln. Det du söker kan du få fram genom att lösa ut det.",
+   "ex": "Area rektangel = b · h. 48 = 6 · h → h = 8."
+  },
+  {
+   "id": "forhallande",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Saft blandas 1:4 med vatten. Hur mycket saft till 2 liter färdig dryck?",
+   "a": "1 + 4 = 5 delar. 2 l / 5 = 0,4 l per del. Saft = 1 del = 0,4 l (4 dl).",
+   "why": "Lägg ihop delarna först, dela sedan helheten med antalet delar.",
+   "ex": "Pojkar:flickor = 2:3 i en klass med 25 elever → 10 pojkar, 15 flickor."
+  },
+  {
+   "id": "olikhet",
+   "lvl": "G",
    "t": "Ekvationer",
-   "q": "Summan av tre tal som följer på varandra är 48. Vilka är talen?",
-   "a": "Kalla det minsta x. Talen: x, x + 1, x + 2. x + x + 1 + x + 2 = 48 → 3x + 3 = 48 → x = 15. Talen: 15, 16, 17.",
-   "why": "Textuppgift: 1) bestäm vad x är, 2) skriv allt med x, 3) ställ upp ekvationen, 4) svara på frågan.",
-   "ex": "Lisa är 3 år äldre än Omar. Tillsammans 31 år: x + x + 3 = 31 → Omar 14, Lisa 17."
+   "q": "Lös x + 3 > 7. Vilka heltal uppfyller 2x < 10?",
+   "a": "x + 3 > 7 → x > 4. 2x < 10 → x < 5, alltså 4, 3, 2 … (alla heltal under 5).",
+   "why": "Lös som en ekvation, men behåll tecknet. > betyder större än, < mindre än.",
+   "ex": "3x ≥ 12 → x ≥ 4."
+  },
+  {
+   "id": "grundpotens",
+   "lvl": "G",
+   "t": "Taluppfattning",
+   "q": "Skriv 4 500 000 och 0,003 i grundpotensform.",
+   "a": "4 500 000 = 4,5 · 10⁶ (kommat flyttas 6 steg). 0,003 = 3 · 10⁻³.",
+   "why": "Ett tal mellan 1 och 10 gånger en tiopotens. Stora tal: positiv exponent. Små tal: negativ.",
+   "ex": "Jordens befolkning cirka 8 · 10⁹."
   },
   {
    "id": "monster",
@@ -185,24 +300,6 @@
    "a": "Det ökar med 3 varje gång → 3n. Figur 1: 3 · 1 = 3, men det ska vara 4, så lägg till 1. Formel: 3n + 1.",
    "why": "Ökningen per steg är talet framför n. Justera sedan med det som saknas för figur 1.",
    "ex": "5, 9, 13 … → ökar 4 → 4n + 1."
-  },
-  {
-   "id": "monster-bak",
-   "lvl": "H",
-   "t": "Mönster",
-   "q": "Formeln är 3n + 1. Vilken figur har 100 stickor?",
-   "a": "Ställ upp ekvationen 3n + 1 = 100 → 3n = 99 → n = 33. Figur 33.",
-   "why": "Framåt: sätt in n. Baklänges: lös ekvationen.",
-   "ex": "4n + 1 = 81 → n = 20."
-  },
-  {
-   "id": "formel",
-   "lvl": "G",
-   "t": "Formler",
-   "q": "Sträcka = hastighet · tid. Hur långt kommer du på 2,5 h i 80 km/h? Hur länge tar 240 km?",
-   "a": "s = 80 · 2,5 = 200 km. Tid = sträcka / hastighet = 240 / 80 = 3 h.",
-   "why": "Sätt in det du vet i formeln. Det du söker kan du få fram genom att lösa ut det.",
-   "ex": "Area rektangel = b · h. 48 = 6 · h → h = 8."
   },
   {
    "id": "np-redovisa",
@@ -230,6 +327,69 @@
    "a": "Gör ett överslag med runda tal. Fråga: kan svaret vara så stort/litet? Sätt in svaret i uppgiften igen.",
    "why": "Rimlighet fångar de största felen, t.ex. 1,5 i stället för 1,015 i ränta.",
    "ex": "5 000 kr med 1,5 % ränta i 3 år blir inte 16 875 kr: det är mer än tre gånger pengarna."
+  },
+  {
+   "id": "formel-los",
+   "lvl": "G",
+   "t": "Formler",
+   "q": "Lös ut b ur A = b · h. Lös ut t ur s = v · t.",
+   "a": "b = A / h. t = s / v.",
+   "why": "Gör samma sak på båda sidor som i en ekvation: dela med det som står gånger.",
+   "ex": "Omkrets O = 2πr → r = O / (2π)."
+  },
+  {
+   "id": "ekv-text",
+   "lvl": "H",
+   "t": "Ekvationer",
+   "q": "Summan av tre tal som följer på varandra är 48. Vilka är talen?",
+   "a": "Kalla det minsta x. Talen: x, x + 1, x + 2. x + x + 1 + x + 2 = 48 → 3x + 3 = 48 → x = 15. Talen: 15, 16, 17.",
+   "why": "Textuppgift: 1) bestäm vad x är, 2) skriv allt med x, 3) ställ upp ekvationen, 4) svara på frågan.",
+   "ex": "Lisa är 3 år äldre än Omar. Tillsammans 31 år: x + x + 3 = 31 → Omar 14, Lisa 17."
+  },
+  {
+   "id": "monster-bak",
+   "lvl": "H",
+   "t": "Mönster",
+   "q": "Formeln är 3n + 1. Vilken figur har 100 stickor?",
+   "a": "Ställ upp ekvationen 3n + 1 = 100 → 3n = 99 → n = 33. Figur 33.",
+   "why": "Framåt: sätt in n. Baklänges: lös ekvationen.",
+   "ex": "4n + 1 = 81 → n = 20."
+  },
+  {
+   "id": "alg-faktor",
+   "lvl": "H",
+   "t": "Algebra",
+   "q": "Bryt ut gemensam faktor: 6x + 9",
+   "a": "Båda termerna är delbara med 3: 6x + 9 = 3(2x + 3).",
+   "why": "Faktorisering är att multiplicera in baklänges. Kontrollera genom att multiplicera in igen.",
+   "ex": "4a − 8 = 4(a − 2)."
+  },
+  {
+   "id": "ekv-kvadrat",
+   "lvl": "H",
+   "t": "Ekvationer",
+   "q": "Lös x² = 49 och x² + 5 = 30.",
+   "a": "x² = 49 → x = 7 eller x = −7. x² + 5 = 30 → x² = 25 → x = ±5.",
+   "why": "En andragradsekvation av den här typen har två lösningar: både plus och minus. På NP 2025 klarade bara cirka en tredjedel en sådan uppgift.",
+   "ex": "x² = 100 → x = ±10."
+  },
+  {
+   "id": "ekv-brak",
+   "lvl": "H",
+   "t": "Ekvationer",
+   "q": "Lös x/2 + x/3 = 10.",
+   "a": "Gånger 6 på båda sidor: 3x + 2x = 60 → 5x = 60 → x = 12.",
+   "why": "Multiplicera med ett tal som alla nämnare går upp i, så försvinner bråken.",
+   "ex": "x/4 + x/2 = 6 → x + 2x = 24 → x = 8."
+  },
+  {
+   "id": "alg-delbar",
+   "lvl": "H",
+   "t": "Algebra",
+   "q": "Visa att summan av tre tal som följer på varandra alltid är delbar med 3.",
+   "a": "x + (x + 1) + (x + 2) = 3x + 3 = 3(x + 1). Det är 3 gånger ett heltal, alltså delbart med 3.",
+   "why": "A-nivå: visa med algebra att något gäller för alla tal, inte bara ett exempel.",
+   "ex": "Summan av två udda tal: (2a + 1) + (2b + 1) = 2(a + b + 1), alltid jämn."
   },
   {
    "id": "prov-hela",
@@ -1457,6 +1617,630 @@
    ],
    "ans": 1,
    "exp": "En dörr är ungefär 2 m."
+  },
+  {
+   "id": "n1q65",
+   "c": "neg-tal",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna −3 − 5",
+   "acc": [
+    "-8",
+    "−8"
+   ],
+   "exp": "Längre ner på tallinjen."
+  },
+  {
+   "id": "n1q66",
+   "c": "neg-tal",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna (−4) · (−2)",
+   "acc": [
+    "8"
+   ],
+   "exp": "Minus gånger minus blir plus."
+  },
+  {
+   "id": "n1q67",
+   "c": "neg-tal",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna −6 + 10",
+   "acc": [
+    "4"
+   ],
+   "exp": "Från −6 upp 10 steg."
+  },
+  {
+   "id": "n1q68",
+   "c": "neg-tal",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna 12 / (−3)",
+   "acc": [
+    "-4",
+    "−4"
+   ],
+   "exp": "Olika tecken ger minus."
+  },
+  {
+   "id": "n1q69",
+   "c": "brak-addera",
+   "lvl": "G",
+   "type": "txt",
+   "q": "1/2 + 1/3 = ? (skriv som a/b)",
+   "acc": [
+    "5/6"
+   ],
+   "exp": "3/6 + 2/6."
+  },
+  {
+   "id": "n1q70",
+   "c": "brak-addera",
+   "lvl": "G",
+   "type": "txt",
+   "q": "3/4 − 1/2 = ?",
+   "acc": [
+    "1/4"
+   ],
+   "exp": "3/4 − 2/4."
+  },
+  {
+   "id": "n1q71",
+   "c": "brak-addera",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad blir 2/5 + 1/5?",
+   "opts": [
+    "3/10",
+    "3/5",
+    "2/25",
+    "1/5"
+   ],
+   "ans": 1,
+   "exp": "Samma nämnare: lägg ihop täljarna."
+  },
+  {
+   "id": "n1q72",
+   "c": "brak-del",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 3/4 av 60?",
+   "acc": [
+    "45"
+   ],
+   "exp": "15 · 3."
+  },
+  {
+   "id": "n1q73",
+   "c": "brak-del",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 2/5 av 30?",
+   "acc": [
+    "12"
+   ],
+   "exp": "6 · 2."
+  },
+  {
+   "id": "n1q74",
+   "c": "brak-del",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 1/3 av 21?",
+   "acc": [
+    "7"
+   ],
+   "exp": "21 / 3."
+  },
+  {
+   "id": "n1q75",
+   "c": "dec-brak-proc",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Skriv 1/4 i procent",
+   "acc": [
+    "25",
+    "25%",
+    "25 %"
+   ],
+   "exp": "0,25."
+  },
+  {
+   "id": "n1q76",
+   "c": "dec-brak-proc",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Skriv 0,6 i procent",
+   "acc": [
+    "60",
+    "60%",
+    "60 %"
+   ],
+   "exp": "0,6 = 60/100."
+  },
+  {
+   "id": "n1q77",
+   "c": "dec-brak-proc",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket är störst?",
+   "opts": [
+    "0,45",
+    "2/5",
+    "42 %",
+    "0,4"
+   ],
+   "ans": 0,
+   "exp": "0,45 > 0,42 > 0,4."
+  },
+  {
+   "id": "n1q78",
+   "c": "dec-brak-proc",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Skriv 3/4 som decimaltal",
+   "acc": [
+    "0,75",
+    "0.75"
+   ],
+   "exp": "3 / 4."
+  },
+  {
+   "id": "n1q79",
+   "c": "potens",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna 2³",
+   "acc": [
+    "8"
+   ],
+   "exp": "2 · 2 · 2."
+  },
+  {
+   "id": "n1q80",
+   "c": "potens",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna 3² + 4²",
+   "acc": [
+    "25"
+   ],
+   "exp": "9 + 16."
+  },
+  {
+   "id": "n1q81",
+   "c": "potens",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad är 10⁴?",
+   "opts": [
+    "40",
+    "1 000",
+    "10 000",
+    "100 000"
+   ],
+   "ans": 2,
+   "exp": "Fyra nollor."
+  },
+  {
+   "id": "n1q82",
+   "c": "kvadratrot",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna √49",
+   "acc": [
+    "7"
+   ],
+   "exp": "7 · 7 = 49."
+  },
+  {
+   "id": "n1q83",
+   "c": "kvadratrot",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna √(9 + 16)",
+   "acc": [
+    "5"
+   ],
+   "exp": "√25."
+  },
+  {
+   "id": "n1q84",
+   "c": "kvadratrot",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna √81 + √4",
+   "acc": [
+    "11"
+   ],
+   "exp": "9 + 2."
+  },
+  {
+   "id": "n1q85",
+   "c": "enheter-langd",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många cm är 3,5 m?",
+   "acc": [
+    "350"
+   ],
+   "exp": "Gånger 100."
+  },
+  {
+   "id": "n1q86",
+   "c": "enheter-langd",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många m är 2,4 km?",
+   "acc": [
+    "2400",
+    "2 400"
+   ],
+   "exp": "Gånger 1 000."
+  },
+  {
+   "id": "n1q87",
+   "c": "enheter-langd",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många m är 45 cm?",
+   "acc": [
+    "0,45",
+    "0.45"
+   ],
+   "exp": "Delat med 100."
+  },
+  {
+   "id": "n1q88",
+   "c": "enheter-volym",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många ml är 0,75 l?",
+   "acc": [
+    "750"
+   ],
+   "exp": "Gånger 1 000."
+  },
+  {
+   "id": "n1q89",
+   "c": "enheter-volym",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många liter är 2 500 cm³?",
+   "acc": [
+    "2,5",
+    "2.5"
+   ],
+   "exp": "1 000 cm³ = 1 l."
+  },
+  {
+   "id": "n1q90",
+   "c": "enheter-volym",
+   "lvl": "G",
+   "type": "mc",
+   "q": "1 dm³ är lika med",
+   "opts": [
+    "1 ml",
+    "1 dl",
+    "1 l",
+    "10 l"
+   ],
+   "ans": 2,
+   "exp": "1 dm³ = 1 liter."
+  },
+  {
+   "id": "n1q91",
+   "c": "tid-dec",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många minuter är 1,5 h?",
+   "acc": [
+    "90"
+   ],
+   "exp": "1,5 · 60."
+  },
+  {
+   "id": "n1q92",
+   "c": "tid-dec",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många minuter är 0,25 h?",
+   "acc": [
+    "15"
+   ],
+   "exp": "0,25 · 60."
+  },
+  {
+   "id": "n1q93",
+   "c": "tid-dec",
+   "lvl": "G",
+   "type": "mc",
+   "q": "2,2 h är",
+   "opts": [
+    "2 h 20 min",
+    "2 h 12 min",
+    "2 h 2 min",
+    "2 h 22 min"
+   ],
+   "ans": 1,
+   "exp": "0,2 · 60 = 12."
+  },
+  {
+   "id": "n1q94",
+   "c": "forhallande",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Saft 1:4 med vatten. Hur många dl saft till 2 l dryck?",
+   "acc": [
+    "4",
+    "4 dl"
+   ],
+   "exp": "5 delar, 1 del = 4 dl."
+  },
+  {
+   "id": "n1q95",
+   "c": "forhallande",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Pojkar:flickor = 2:3, 25 elever. Hur många pojkar?",
+   "acc": [
+    "10"
+   ],
+   "exp": "25 / 5 · 2."
+  },
+  {
+   "id": "n1q96",
+   "c": "forhallande",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Ett recept för 4 personer kräver 6 dl mjölk. Hur mycket för 6 personer?",
+   "opts": [
+    "8 dl",
+    "9 dl",
+    "10 dl",
+    "12 dl"
+   ],
+   "ans": 1,
+   "exp": "1,5 dl per person."
+  },
+  {
+   "id": "n1q97",
+   "c": "olikhet",
+   "lvl": "G",
+   "type": "txt",
+   "q": "x + 3 > 7. Vad gäller för x? (skriv t.ex. x>4)",
+   "acc": [
+    "x>4",
+    "x > 4"
+   ],
+   "exp": "Dra bort 3."
+  },
+  {
+   "id": "n1q98",
+   "c": "olikhet",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket heltal uppfyller 2x < 10?",
+   "opts": [
+    "5",
+    "6",
+    "4",
+    "10"
+   ],
+   "ans": 2,
+   "exp": "x < 5."
+  },
+  {
+   "id": "n1q99",
+   "c": "olikhet",
+   "lvl": "G",
+   "type": "txt",
+   "q": "3x ≥ 12. Minsta heltal x?",
+   "acc": [
+    "4"
+   ],
+   "exp": "x ≥ 4."
+  },
+  {
+   "id": "n1q100",
+   "c": "grundpotens",
+   "lvl": "G",
+   "type": "mc",
+   "q": "4 500 000 i grundpotensform?",
+   "opts": [
+    "45 · 10⁵",
+    "4,5 · 10⁶",
+    "4,5 · 10⁵",
+    "0,45 · 10⁷"
+   ],
+   "ans": 1,
+   "exp": "Mellan 1 och 10, sex steg."
+  },
+  {
+   "id": "n1q101",
+   "c": "grundpotens",
+   "lvl": "G",
+   "type": "mc",
+   "q": "0,003 i grundpotensform?",
+   "opts": [
+    "3 · 10³",
+    "3 · 10⁻³",
+    "0,3 · 10⁻²",
+    "3 · 10⁻²"
+   ],
+   "ans": 1,
+   "exp": "Tre steg åt höger."
+  },
+  {
+   "id": "n1q102",
+   "c": "grundpotens",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Skriv 2 · 10³ som vanligt tal",
+   "acc": [
+    "2000",
+    "2 000"
+   ],
+   "exp": "2 · 1 000."
+  },
+  {
+   "id": "n1q103",
+   "c": "formel-los",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Lös ut b ur A = b · h",
+   "opts": [
+    "b = A · h",
+    "b = A / h",
+    "b = h / A",
+    "b = A − h"
+   ],
+   "ans": 1,
+   "exp": "Dela med h."
+  },
+  {
+   "id": "n1q104",
+   "c": "formel-los",
+   "lvl": "G",
+   "type": "txt",
+   "q": "A = b · h, A = 48 och b = 8. Vad är h?",
+   "acc": [
+    "6"
+   ],
+   "exp": "48 / 8."
+  },
+  {
+   "id": "n1q105",
+   "c": "formel-los",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Lös ut t ur s = v · t",
+   "opts": [
+    "t = s · v",
+    "t = v / s",
+    "t = s / v",
+    "t = s − v"
+   ],
+   "ans": 2,
+   "exp": "Dela med v."
+  },
+  {
+   "id": "n1q106",
+   "c": "alg-faktor",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Bryt ut 3: 6x + 9 = 3(…). Vad står i parentesen?",
+   "acc": [
+    "2x+3",
+    "2x + 3"
+   ],
+   "exp": "6x / 3 och 9 / 3."
+  },
+  {
+   "id": "n1q107",
+   "c": "alg-faktor",
+   "lvl": "G",
+   "type": "mc",
+   "q": "4a − 8 faktoriserat?",
+   "opts": [
+    "4(a − 8)",
+    "4(a − 2)",
+    "2(2a − 8)",
+    "a(4 − 8)"
+   ],
+   "ans": 1,
+   "exp": "4 · 2 = 8."
+  },
+  {
+   "id": "n1q108",
+   "c": "ekv-kvadrat",
+   "lvl": "G",
+   "type": "txt",
+   "q": "x² = 49. Positiva lösningen?",
+   "acc": [
+    "7"
+   ],
+   "exp": "Och −7."
+  },
+  {
+   "id": "n1q109",
+   "c": "ekv-kvadrat",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Lösningar till x² = 25?",
+   "opts": [
+    "Bara 5",
+    "5 och −5",
+    "12,5",
+    "Inga"
+   ],
+   "ans": 1,
+   "exp": "Både 5² och (−5)² är 25."
+  },
+  {
+   "id": "n1q110",
+   "c": "ekv-kvadrat",
+   "lvl": "G",
+   "type": "txt",
+   "q": "x² + 5 = 30. Positiva lösningen?",
+   "acc": [
+    "5"
+   ],
+   "exp": "x² = 25."
+  },
+  {
+   "id": "n1q111",
+   "c": "ekv-brak",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös x/2 + x/3 = 10",
+   "acc": [
+    "12"
+   ],
+   "exp": "Gånger 6: 5x = 60."
+  },
+  {
+   "id": "n1q112",
+   "c": "ekv-brak",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös x/4 + x/2 = 6",
+   "acc": [
+    "8"
+   ],
+   "exp": "Gånger 4: 3x = 24."
+  },
+  {
+   "id": "n1q113",
+   "c": "alg-delbar",
+   "lvl": "G",
+   "type": "mc",
+   "q": "x + (x + 1) + (x + 2) förenklat?",
+   "opts": [
+    "3x + 2",
+    "3x + 3",
+    "x + 3",
+    "3x"
+   ],
+   "ans": 1,
+   "exp": "x + x + x och 1 + 2."
+  },
+  {
+   "id": "n1q114",
+   "c": "alg-delbar",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Varför är 3(x + 1) alltid delbart med 3?",
+   "opts": [
+    "Det är det inte",
+    "Det är 3 gånger ett heltal",
+    "x är alltid 3",
+    "För att 1 är udda"
+   ],
+   "ans": 1,
+   "exp": "3 gånger ett heltal."
   }
  ],
  "boss": [
@@ -1506,6 +2290,78 @@
     "Uttryck med x",
     "Ekvationen löst",
     "Rätt tre tal"
+   ]
+  },
+  {
+   "id": "n1b5",
+   "lvl": "G",
+   "c": "forhallande",
+   "q": "Skriv på papper. En saftflaska blandas 1:5 med vatten. a) Hur mycket saft behövs till 1,8 liter dryck? b) Hur mycket vatten? c) Du har 3 dl saft. Hur mycket dryck kan du göra?",
+   "facit": "a) 6 delar, 1,8 / 6 = 0,3 l saft. b) 1,5 l vatten. c) 3 dl = 1 del → 6 delar = 18 dl = 1,8 l.",
+   "check": [
+    "a) 0,3 l med uträkning",
+    "b) 1,5 l",
+    "c) 1,8 l"
+   ]
+  },
+  {
+   "id": "n1b6",
+   "lvl": "G",
+   "c": "enheter-volym",
+   "q": "Skriv på papper. Ett akvarium är 60 cm långt, 30 cm brett och 40 cm högt. a) Hur många liter rymmer det? b) Det fylls till 3/4. Hur många liter är det?",
+   "facit": "a) 60 · 30 · 40 = 72 000 cm³ = 72 liter. b) 3/4 · 72 = 54 liter.",
+   "check": [
+    "Volym i cm³",
+    "Omvandling till liter",
+    "b) 54 liter"
+   ]
+  },
+  {
+   "id": "n1b7",
+   "lvl": "G",
+   "c": "tid-dec",
+   "q": "Skriv på papper. Sixten cyklar 18 km på 45 minuter. a) Hur många timmar är 45 minuter i decimalform? b) Vad är hans medelhastighet i km/h? c) Hur långt hinner han på 1 h 20 min i samma fart?",
+   "facit": "a) 0,75 h. b) 18 / 0,75 = 24 km/h. c) 1 h 20 min ≈ 1,33 h → 24 · 1,33 ≈ 32 km.",
+   "check": [
+    "a) 0,75 h",
+    "b) 24 km/h",
+    "c) ca 32 km med uträkning"
+   ]
+  },
+  {
+   "id": "n1b8",
+   "lvl": "G",
+   "c": "np-redovisa",
+   "q": "Skriv på papper och redovisa som på NP. En klass med 26 elever ska köpa pizza. En pizza räcker till 3 elever och kostar 95 kr. Varje elev betalar lika mycket. Hur mycket betalar varje elev?",
+   "facit": "26 / 3 ≈ 8,7 → 9 pizzor (avrunda uppåt). 9 · 95 = 855 kr. 855 / 26 ≈ 32,90 kr → ca 33 kr per elev.",
+   "check": [
+    "Avrundar till 9 pizzor och motiverar",
+    "855 kr totalt",
+    "Ca 33 kr per elev med enhet"
+   ]
+  },
+  {
+   "id": "n1b9",
+   "lvl": "H",
+   "c": "ekv-kvadrat",
+   "q": "Skriv på papper. En kvadratisk tomt har arean 144 m². a) Hur lång är en sida? b) Tomten ska få staket runt om. Staket kostar 85 kr per meter. Vad kostar staketet? c) En annan kvadrat har arean 2 · 144 m². Är sidan dubbelt så lång? Motivera.",
+   "facit": "a) √144 = 12 m. b) Omkrets 48 m · 85 = 4 080 kr. c) Nej: √288 ≈ 17 m, inte 24 m. Arean dubblas men sidan blir √2 ≈ 1,41 gånger längre.",
+   "check": [
+    "a) 12 m",
+    "b) 4 080 kr",
+    "c) Nej, med √288 ≈ 17"
+   ]
+  },
+  {
+   "id": "n1b10",
+   "lvl": "H",
+   "c": "alg-delbar",
+   "q": "Skriv på papper. Visa med algebra att summan av två jämna tal alltid är jämn. Ge också ett exempel.",
+   "facit": "Jämna tal: 2a och 2b. 2a + 2b = 2(a + b), alltså 2 gånger ett heltal = jämnt. Exempel: 6 + 8 = 14.",
+   "check": [
+    "Skriver jämna tal som 2a, 2b",
+    "Visar 2(a + b)",
+    "Exempel och slutsats"
    ]
   }
  ],
