@@ -1,0 +1,1612 @@
+{
+ "slug": "ma-np-b1-algebra",
+ "title": "NP matte block 1: algebra och ekvationer",
+ "subject": "Matematik",
+ "exam_date": "2027-05-12",
+ "plan": [
+  {
+   "date": "2026-12-21",
+   "label": "Mån 21/12",
+   "items": [
+    "Pass 1: uttryck, förenkla och räkneordning"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "label": "Tis 22/12",
+   "items": [
+    "Pass 2: parenteser och ställa upp uttryck"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Ons 23/12",
+   "items": [
+    "Pass 3: ekvationer steg för steg"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "label": "Sön 27/12",
+   "items": [
+    "Söndagsprov (övningsprov)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Mån 28/12",
+   "items": [
+    "Pass 4: ekvationer med x på båda sidor och parenteser"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "label": "Tis 29/12",
+   "items": [
+    "Pass 5: mönster och formler"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Ons 30/12",
+   "items": [
+    "Pass 6: NP-teknik + repetition procent och funktioner"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "label": "Lör 2/1",
+   "items": [
+    "Pass 7: blandat, röda kort"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Sön 3/1",
+   "items": [
+    "Helt NP 2019 på papper med förälder (delprov B, C och D)"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "alg-forenkla",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "Hur förenklar du 3x + 5 + 2x − 1?",
+   "a": "Lägg ihop lika termer: x-termer för sig, tal för sig. 3x + 2x = 5x och 5 − 1 = 4. Svar: 5x + 4.",
+   "why": "Bara termer av samma sort går att lägga ihop. x och tal är olika sorter, precis som äpplen och päron.",
+   "ex": "4a + 2 − a + 7 = 3a + 9."
+  },
+  {
+   "id": "alg-insatt",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "Vad är värdet av 3a − 2 om a = 4?",
+   "a": "Byt a mot 4: 3 · 4 − 2 = 12 − 2 = 10.",
+   "why": "Sätt in talet där bokstaven står. Räkna gånger före plus och minus.",
+   "ex": "2x² om x = 3: 2 · 3² = 2 · 9 = 18 (potensen först)."
+  },
+  {
+   "id": "alg-ordning",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "I vilken ordning räknar du 8 + 2 · 3² − (4 − 1)?",
+   "a": "1) Parentes: 4 − 1 = 3. 2) Potens: 3² = 9. 3) Gånger: 2 · 9 = 18. 4) Plus/minus: 8 + 18 − 3 = 23.",
+   "why": "Prioriteringsregeln: parenteser, potenser, gånger/delat, plus/minus.",
+   "ex": "20 − 3 · 4 = 20 − 12 = 8, inte 17 · 4."
+  },
+  {
+   "id": "alg-parentes",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "Hur multiplicerar du in 3(x + 4) och 10 − (x − 2)?",
+   "a": "3(x + 4) = 3x + 12: talet framför gånger varje term. 10 − (x − 2) = 10 − x + 2 = 12 − x: minus framför parentes byter tecken på allt inuti.",
+   "why": "Glöm inte den andra termen: 3 · 4 också. Minus framför parentesen är vanligaste felet.",
+   "ex": "−2(a − 5) = −2a + 10."
+  },
+  {
+   "id": "alg-stalla",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "Ett äpple kostar x kr och en banan 4 kr mindre. Skriv ett uttryck för 3 äpplen och 2 bananer.",
+   "a": "Banan: x − 4. Totalt: 3x + 2(x − 4) = 3x + 2x − 8 = 5x − 8.",
+   "why": "Skriv först vad en sak kostar med x, sedan antal gånger det. Förenkla till sist.",
+   "ex": "En tröja kostar x kr och byxor dubbelt så mycket: x + 2x = 3x."
+  },
+  {
+   "id": "alg-tolka",
+   "lvl": "G",
+   "t": "Algebra",
+   "q": "Ett gym kostar 200 + 50x kr. Vad betyder 200, 50 och x?",
+   "a": "200 kr är fast avgift (betalas en gång). 50 kr betalas per besök. x är antal besök.",
+   "why": "Talet utan x är fast. Talet framför x ändras med antalet. Samma som m och k i y = kx + m.",
+   "ex": "Taxi 45 + 12x: 45 kr start, 12 kr per km."
+  },
+  {
+   "id": "ekv-vad",
+   "lvl": "G",
+   "t": "Ekvationer",
+   "q": "Vad är en ekvation och hur kontrollerar du svaret?",
+   "a": "En likhet med ett okänt tal, t.ex. 4x − 7 = 21. Du kontrollerar genom att sätta in svaret: 4 · 7 − 7 = 21 stämmer.",
+   "why": "Kontrollen tar 10 sekunder och ger säkra poäng. Gör den alltid.",
+   "ex": "x + 9 = 15 → x = 6. Kontroll: 6 + 9 = 15."
+  },
+  {
+   "id": "ekv-steg",
+   "lvl": "G",
+   "t": "Ekvationer",
+   "q": "Lös 4x − 7 = 21.",
+   "a": "Lägg till 7 på båda sidor: 4x = 28. Dela båda sidor med 4: x = 7.",
+   "why": "Gör samma sak på båda sidor. Ta bort plus/minus först, sedan gånger/delat.",
+   "ex": "3x + 5 = 20 → 3x = 15 → x = 5."
+  },
+  {
+   "id": "ekv-delat",
+   "lvl": "G",
+   "t": "Ekvationer",
+   "q": "Lös x/3 + 2 = 6.",
+   "a": "Dra bort 2: x/3 = 4. Gånger 3: x = 12.",
+   "why": "Delat med 3 tas bort genom att multiplicera med 3 på båda sidor.",
+   "ex": "x/5 − 1 = 3 → x/5 = 4 → x = 20."
+  },
+  {
+   "id": "ekv-bada",
+   "lvl": "G",
+   "t": "Ekvationer",
+   "q": "Lös 5x + 3 = 2x + 12.",
+   "a": "Samla x på en sida: dra bort 2x → 3x + 3 = 12. Dra bort 3 → 3x = 9. x = 3.",
+   "why": "Flytta x-termerna till den sida där det finns flest x, så slipper du minus.",
+   "ex": "7x − 4 = 3x + 8 → 4x = 12 → x = 3."
+  },
+  {
+   "id": "ekv-parentes",
+   "lvl": "G",
+   "t": "Ekvationer",
+   "q": "Lös 2(x + 3) = 20.",
+   "a": "Multiplicera in: 2x + 6 = 20. Dra bort 6: 2x = 14. x = 7. (Eller dela först med 2: x + 3 = 10.)",
+   "why": "Två vägar fungerar. Kontrollera: 2(7 + 3) = 20.",
+   "ex": "3(x − 2) = 15 → x − 2 = 5 → x = 7."
+  },
+  {
+   "id": "ekv-text",
+   "lvl": "H",
+   "t": "Ekvationer",
+   "q": "Summan av tre tal som följer på varandra är 48. Vilka är talen?",
+   "a": "Kalla det minsta x. Talen: x, x + 1, x + 2. x + x + 1 + x + 2 = 48 → 3x + 3 = 48 → x = 15. Talen: 15, 16, 17.",
+   "why": "Textuppgift: 1) bestäm vad x är, 2) skriv allt med x, 3) ställ upp ekvationen, 4) svara på frågan.",
+   "ex": "Lisa är 3 år äldre än Omar. Tillsammans 31 år: x + x + 3 = 31 → Omar 14, Lisa 17."
+  },
+  {
+   "id": "monster",
+   "lvl": "G",
+   "t": "Mönster",
+   "q": "Figur 1 har 4 stickor, figur 2 har 7, figur 3 har 10. Skriv en formel för figur n.",
+   "a": "Det ökar med 3 varje gång → 3n. Figur 1: 3 · 1 = 3, men det ska vara 4, så lägg till 1. Formel: 3n + 1.",
+   "why": "Ökningen per steg är talet framför n. Justera sedan med det som saknas för figur 1.",
+   "ex": "5, 9, 13 … → ökar 4 → 4n + 1."
+  },
+  {
+   "id": "monster-bak",
+   "lvl": "H",
+   "t": "Mönster",
+   "q": "Formeln är 3n + 1. Vilken figur har 100 stickor?",
+   "a": "Ställ upp ekvationen 3n + 1 = 100 → 3n = 99 → n = 33. Figur 33.",
+   "why": "Framåt: sätt in n. Baklänges: lös ekvationen.",
+   "ex": "4n + 1 = 81 → n = 20."
+  },
+  {
+   "id": "formel",
+   "lvl": "G",
+   "t": "Formler",
+   "q": "Sträcka = hastighet · tid. Hur långt kommer du på 2,5 h i 80 km/h? Hur länge tar 240 km?",
+   "a": "s = 80 · 2,5 = 200 km. Tid = sträcka / hastighet = 240 / 80 = 3 h.",
+   "why": "Sätt in det du vet i formeln. Det du söker kan du få fram genom att lösa ut det.",
+   "ex": "Area rektangel = b · h. 48 = 6 · h → h = 8."
+  },
+  {
+   "id": "np-redovisa",
+   "lvl": "G",
+   "t": "NP-teknik",
+   "q": "Hur redovisar du en uppgift på NP så att du får alla poäng?",
+   "a": "1) Skriv vad du räknar ut (ord eller x = …). 2) Skriv uträkningen. 3) Svar med enhet. 4) Kolla att svaret är rimligt.",
+   "why": "På D-delen ger redovisningen poäng även om svaret blir fel. Bara svar ger ofta 0.",
+   "ex": "\"Pris per elev: 4 200 / 28 = 150 kr. Med inträde 150 + 85 = 235 kr. Svar: 235 kr.\""
+  },
+  {
+   "id": "np-borja",
+   "lvl": "G",
+   "t": "NP-teknik",
+   "q": "Vad gör du när du inte vet hur du ska börja på en uppgift?",
+   "a": "Skriv det du vet. Rita en bild eller tabell. Pröva med ett enkelt tal. Lämna aldrig tomt: en påbörjad lösning ger ofta delpoäng.",
+   "why": "På övningsprovet lämnades 15 poäng tomma. Det är ungefär skillnaden mellan E och C.",
+   "ex": "Pröva: om 5 besök: A 450 kr, B 500 kr. 6 besök: lika. Svar: 6 besök."
+  },
+  {
+   "id": "np-rimlig",
+   "lvl": "G",
+   "t": "NP-teknik",
+   "q": "Hur kollar du att ett svar är rimligt?",
+   "a": "Gör ett överslag med runda tal. Fråga: kan svaret vara så stort/litet? Sätt in svaret i uppgiften igen.",
+   "why": "Rimlighet fångar de största felen, t.ex. 1,5 i stället för 1,015 i ränta.",
+   "ex": "5 000 kr med 1,5 % ränta i 3 år blir inte 16 875 kr: det är mer än tre gånger pengarna."
+  },
+  {
+   "id": "prov-hela",
+   "lvl": "G",
+   "t": "Provets missar",
+   "q": "30 % av ett tal är 60. Vilket är talet?",
+   "a": "Det hela = delen / andelen = 60 / 0,30 = 200.",
+   "why": "Om 30 % = 60 så är 10 % = 20 och 100 % = 200. Sluta inte efter 10 %, gå hela vägen till 100 %.",
+   "ex": "Efter +15 % kostar något 345 kr: 345 / 1,15 = 300 kr."
+  },
+  {
+   "id": "prov-ranta",
+   "lvl": "G",
+   "t": "Provets missar",
+   "q": "8 000 kr växer med 2,5 % per år i 4 år. Vilken förändringsfaktor och hur mycket blir det?",
+   "a": "FF = 1,025 (inte 0,25). 8 000 · 1,025⁴ ≈ 8 830 kr.",
+   "why": "Höjning med p % ger FF = 1 + p/100. 2,5 % = 0,025, så FF = 1,025. Ränta på ränta: upphöjt till antal år.",
+   "ex": "3 % i 5 år: 1,03⁵. 0,5 % i 2 år: 1,005²."
+  },
+  {
+   "id": "prov-linjer",
+   "lvl": "G",
+   "t": "Provets missar",
+   "q": "Gym A: 300 kr + 50 kr per besök. Gym B: 100 kr per besök. När kostar de lika? Är B proportionellt?",
+   "a": "A: y = 50x + 300. B: y = 100x. Lika: 50x + 300 = 100x → 300 = 50x → x = 6 besök. B är proportionellt (m = 0), A är det inte.",
+   "why": "Startavgift = m. Proportionellt bara om m = 0, då går linjen genom origo. Sätt uttrycken lika för att hitta när de kostar lika.",
+   "ex": "Taxi 50 kr + 15 kr/km är inte proportionellt. 290 kr: (290 − 50) / 15 = 16 km."
+  },
+  {
+   "id": "prov-km",
+   "lvl": "G",
+   "t": "Provets missar",
+   "q": "y = −2x + 6. Vad är k och m? Lutar linjen uppåt eller nedåt?",
+   "a": "k = −2 (talet framför x). m = 6 (talet utan x). k är negativt, så linjen lutar nedåt.",
+   "why": "k = lutningen: positivt uppåt, negativt nedåt. m = där linjen skär y-axeln, punkten (0, m).",
+   "ex": "y = 3x − 5: k = 3 (uppåt), m = −5. y = −x + 2: k = −1 (nedåt), m = 2."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "pi1",
+   "c": "prov-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = −2x + 6. Vad är k? (bara talet)",
+   "acc": [
+    "-2",
+    "−2"
+   ],
+   "exp": "k är talet framför x: −2."
+  },
+  {
+   "id": "pi2",
+   "c": "prov-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = −2x + 6. Vad är m? (bara talet)",
+   "acc": [
+    "6"
+   ],
+   "exp": "m är talet utan x: 6."
+  },
+  {
+   "id": "pi3",
+   "c": "prov-km",
+   "lvl": "G",
+   "type": "mc",
+   "q": "y = −2x + 6. Hur lutar linjen?",
+   "opts": [
+    "Uppåt",
+    "Nedåt",
+    "Den är vågrät",
+    "Det går inte att säga"
+   ],
+   "ans": 1,
+   "exp": "k = −2 är negativt, så nedåt."
+  },
+  {
+   "id": "pi4",
+   "c": "prov-km",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Var skär y = 5x − 4 y-axeln?",
+   "opts": [
+    "(0, 5)",
+    "(0, −4)",
+    "(−4, 0)",
+    "(5, −4)"
+   ],
+   "ans": 1,
+   "exp": "m = −4, alltså (0, −4)."
+  },
+  {
+   "id": "pi13",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "30 % av ett tal är 60. Vilket är talet?",
+   "acc": [
+    "200"
+   ],
+   "exp": "60 / 0,30 = 200."
+  },
+  {
+   "id": "pi14",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "25 % av ett tal är 40. Vilket är talet?",
+   "acc": [
+    "160"
+   ],
+   "exp": "40 / 0,25 = 160."
+  },
+  {
+   "id": "pi15",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter en höjning med 15 % kostar ett kort 345 kr. Vad kostade det innan? (kr)",
+   "acc": [
+    "300",
+    "300 kr"
+   ],
+   "exp": "345 / 1,15 = 300."
+  },
+  {
+   "id": "pi16",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur många procent är 12 av 48?",
+   "acc": [
+    "25",
+    "25%"
+   ],
+   "exp": "12 / 48 = 0,25 = 25 %."
+  },
+  {
+   "id": "pi17",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förändringsfaktorn vid 2,5 % ränta per år?",
+   "acc": [
+    "1,025",
+    "1.025"
+   ],
+   "exp": "1 + 0,025 = 1,025."
+  },
+  {
+   "id": "pi18",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förändringsfaktorn vid 4 % ökning?",
+   "acc": [
+    "1,04",
+    "1.04"
+   ],
+   "exp": "1 + 0,04."
+  },
+  {
+   "id": "pi19",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilken uträkning ger 8 000 kr efter 4 år med 2,5 % ränta?",
+   "opts": [
+    "8 000 · 0,25⁴",
+    "8 000 · 1,025⁴",
+    "8 000 · 1,25 · 4",
+    "8 000 + 4 · 2,5"
+   ],
+   "ans": 1,
+   "exp": "Ränta på ränta: FF upphöjt till antal år."
+  },
+  {
+   "id": "pi20",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Räntan höjs från 4 % till 5 %. Hur stor är höjningen?",
+   "opts": [
+    "1 procent",
+    "1 procentenhet och 25 %",
+    "25 procentenheter",
+    "5 %"
+   ],
+   "ans": 1,
+   "exp": "5 − 4 = 1 procentenhet. 1/4 = 25 % i procent."
+  },
+  {
+   "id": "pi21",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "300 + 50x = 100x. Vad är x?",
+   "acc": [
+    "6"
+   ],
+   "exp": "300 = 50x, x = 6."
+  },
+  {
+   "id": "pi22",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilken funktion är en proportionalitet?",
+   "opts": [
+    "y = 5x + 2",
+    "y = x + 5",
+    "y = 5x",
+    "y = 2x − 1"
+   ],
+   "ans": 2,
+   "exp": "Bara y = 5x har m = 0 och går genom origo."
+  },
+  {
+   "id": "pi23",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Taxi: 50 kr start + 15 kr per km. Är priset proportionellt?",
+   "opts": [
+    "Ja, priset ökar lika mycket per km",
+    "Nej, 0 km kostar 50 kr",
+    "Ja, för det är en rät linje",
+    "Nej, för k är för stort"
+   ],
+   "ans": 1,
+   "exp": "Startavgiften gör att linjen inte går genom origo."
+  },
+  {
+   "id": "pi24",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Taxi: 50 kr start + 15 kr per km. Hur många km för 290 kr?",
+   "acc": [
+    "16",
+    "16 km"
+   ],
+   "exp": "(290 − 50) / 15 = 16."
+  },
+  {
+   "id": "pi25",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Gym A: 300 + 50x. Gym B: 100x. Vad kostar gym A för 10 besök? (kr)",
+   "acc": [
+    "800",
+    "800 kr"
+   ],
+   "exp": "300 + 50·10 = 800, B kostar 1 000."
+  },
+  {
+   "id": "pi26",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter en höjning med 20 % kostar en jacka 960 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "800",
+    "800 kr"
+   ],
+   "exp": "960 / 1,2 = 800. Kontroll: 800 · 1,2 = 960."
+  },
+  {
+   "id": "pi27",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Efter 25 % höjning kostar något 500 kr. Hur räknar du priset innan?",
+   "opts": [
+    "500 · 1,25",
+    "500 / 1,25",
+    "500 · 0,75",
+    "500 − 25"
+   ],
+   "ans": 1,
+   "exp": "Priset innan · 1,25 = 500, alltså dela: 500 / 1,25 = 400."
+  },
+  {
+   "id": "pi28",
+   "c": "prov-hela",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter 10 % rabatt kostar en tröja 450 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "500",
+    "500 kr"
+   ],
+   "exp": "450 / 0,9 = 500."
+  },
+  {
+   "id": "pi29",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förändringsfaktorn vid 1,5 % ränta per år?",
+   "acc": [
+    "1,015",
+    "1.015"
+   ],
+   "exp": "1 + 0,015 = 1,015, inte 1,5."
+  },
+  {
+   "id": "pi30",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "5 000 kr med 1,5 % ränta i 3 år. Vilken uträkning?",
+   "opts": [
+    "5 000 · 1,5³",
+    "5 000 · 1,015³",
+    "5 000 · 1,15³",
+    "5 000 · 0,015 · 3"
+   ],
+   "ans": 1,
+   "exp": "1,5 % → 1,015. Upphöjt till 3 för 3 år. ≈ 5 228 kr."
+  },
+  {
+   "id": "pi31",
+   "c": "prov-ranta",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Någon räknar 5 000 · 1,5³ ≈ 16 875 kr för 1,5 % ränta i 3 år. Vad är fel?",
+   "opts": [
+    "Inget",
+    "Faktorn ska vara 1,015, pengar växer inte 50 % per år",
+    "Det ska vara gånger 3",
+    "Det ska vara 0,15"
+   ],
+   "ans": 1,
+   "exp": "Kolla rimligheten: 1,5 % är litet, så svaret ska vara lite mer än 5 000."
+  },
+  {
+   "id": "pi32",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hyrcykel A: 40 kr + 10 kr/timme. B: 20 kr/timme. Efter hur många timmar kostar de lika?",
+   "acc": [
+    "4"
+   ],
+   "exp": "10x + 40 = 20x → 40 = 10x → x = 4."
+  },
+  {
+   "id": "pi33",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Hur hittar du när två alternativ kostar lika mycket?",
+   "opts": [
+    "Lägg ihop funktionerna",
+    "Sätt funktionerna lika och lös ut x",
+    "Jämför bara m",
+    "Jämför bara k"
+   ],
+   "ans": 1,
+   "exp": "Skriv båda som y = kx + m, sätt dem lika, lös ut x."
+  },
+  {
+   "id": "pi34",
+   "c": "prov-linjer",
+   "lvl": "G",
+   "type": "txt",
+   "q": "A: y = 15x + 60. B: y = 25x. När kostar de lika? (x)",
+   "acc": [
+    "6"
+   ],
+   "exp": "15x + 60 = 25x → 60 = 10x → x = 6."
+  },
+  {
+   "id": "n1q1",
+   "c": "alg-forenkla",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förenkla 3x + 5 + 2x − 1",
+   "acc": [
+    "5x+4",
+    "5x + 4"
+   ],
+   "exp": "3x + 2x = 5x, 5 − 1 = 4."
+  },
+  {
+   "id": "n1q2",
+   "c": "alg-forenkla",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förenkla 4a + 2 − a + 7",
+   "acc": [
+    "3a+9",
+    "3a + 9"
+   ],
+   "exp": "4a − a = 3a, 2 + 7 = 9."
+  },
+  {
+   "id": "n1q3",
+   "c": "alg-forenkla",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket är 6y − 2 + y?",
+   "opts": [
+    "5y",
+    "7y − 2",
+    "4y",
+    "6y − 1"
+   ],
+   "ans": 1,
+   "exp": "6y + y = 7y."
+  },
+  {
+   "id": "n1q4",
+   "c": "alg-forenkla",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förenkla 2x + 3 + 5x − 8",
+   "acc": [
+    "7x-5",
+    "7x − 5",
+    "7x - 5"
+   ],
+   "exp": "2x + 5x = 7x, 3 − 8 = −5."
+  },
+  {
+   "id": "n1q5",
+   "c": "alg-insatt",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 3a − 2 om a = 4?",
+   "acc": [
+    "10"
+   ],
+   "exp": "12 − 2."
+  },
+  {
+   "id": "n1q6",
+   "c": "alg-insatt",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 2x² om x = 3?",
+   "acc": [
+    "18"
+   ],
+   "exp": "Potensen först: 2 · 9."
+  },
+  {
+   "id": "n1q7",
+   "c": "alg-insatt",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Vad är 5 + 4b om b = −2?",
+   "acc": [
+    "-3",
+    "−3"
+   ],
+   "exp": "5 + 4 · (−2) = 5 − 8."
+  },
+  {
+   "id": "n1q8",
+   "c": "alg-insatt",
+   "lvl": "G",
+   "type": "mc",
+   "q": "a = 2 och b = 5. Vad är 3a + b?",
+   "opts": [
+    "11",
+    "17",
+    "10",
+    "30"
+   ],
+   "ans": 0,
+   "exp": "6 + 5 = 11."
+  },
+  {
+   "id": "n1q9",
+   "c": "alg-ordning",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna 20 − 3 · 4",
+   "acc": [
+    "8"
+   ],
+   "exp": "Gånger först: 20 − 12."
+  },
+  {
+   "id": "n1q10",
+   "c": "alg-ordning",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna 8 + 2 · 3² − (4 − 1)",
+   "acc": [
+    "23"
+   ],
+   "exp": "8 + 18 − 3."
+  },
+  {
+   "id": "n1q11",
+   "c": "alg-ordning",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad räknar du först i 5 + (6 − 2)² · 2?",
+   "opts": [
+    "5 + 6",
+    "Parentesen 6 − 2",
+    "2² · 2",
+    "Gånger 2"
+   ],
+   "ans": 1,
+   "exp": "Parentes först, sedan potens."
+  },
+  {
+   "id": "n1q12",
+   "c": "alg-ordning",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Beräkna (2 + 3) · 4 − 6",
+   "acc": [
+    "14"
+   ],
+   "exp": "5 · 4 − 6."
+  },
+  {
+   "id": "n1q13",
+   "c": "alg-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Multiplicera in 3(x + 4)",
+   "acc": [
+    "3x+12",
+    "3x + 12"
+   ],
+   "exp": "3 · x + 3 · 4."
+  },
+  {
+   "id": "n1q14",
+   "c": "alg-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förenkla 10 − (x − 2)",
+   "acc": [
+    "12-x",
+    "12 − x",
+    "12 - x",
+    "-x+12"
+   ],
+   "exp": "Minus byter tecken: 10 − x + 2."
+  },
+  {
+   "id": "n1q15",
+   "c": "alg-parentes",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad är −2(a − 5)?",
+   "opts": [
+    "−2a − 10",
+    "−2a + 10",
+    "2a − 10",
+    "−2a − 5"
+   ],
+   "ans": 1,
+   "exp": "−2 · (−5) = +10."
+  },
+  {
+   "id": "n1q16",
+   "c": "alg-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Multiplicera in 4(2x − 3)",
+   "acc": [
+    "8x-12",
+    "8x − 12",
+    "8x - 12"
+   ],
+   "exp": "4 · 2x och 4 · 3."
+  },
+  {
+   "id": "n1q17",
+   "c": "alg-stalla",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Ett äpple kostar x kr och en banan 4 kr mindre. Vad kostar en banan?",
+   "opts": [
+    "4x",
+    "x + 4",
+    "x − 4",
+    "4 − x"
+   ],
+   "ans": 2,
+   "exp": "4 kr mindre än x."
+  },
+  {
+   "id": "n1q18",
+   "c": "alg-stalla",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Förenkla 3x + 2(x − 4)",
+   "acc": [
+    "5x-8",
+    "5x − 8",
+    "5x - 8"
+   ],
+   "exp": "3x + 2x − 8."
+  },
+  {
+   "id": "n1q19",
+   "c": "alg-stalla",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Byxor kostar dubbelt så mycket som en tröja (x kr). Uttryck för båda tillsammans?",
+   "opts": [
+    "2x",
+    "x + 2",
+    "3x",
+    "x²"
+   ],
+   "ans": 2,
+   "exp": "x + 2x = 3x."
+  },
+  {
+   "id": "n1q20",
+   "c": "alg-stalla",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Du har x kr och köper 3 glassar för 15 kr styck. Hur mycket har du kvar?",
+   "opts": [
+    "x − 15",
+    "x − 45",
+    "3x − 15",
+    "45 − x"
+   ],
+   "ans": 1,
+   "exp": "3 · 15 = 45."
+  },
+  {
+   "id": "n1q21",
+   "c": "alg-tolka",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Gym: 200 + 50x kr. Vad är 200?",
+   "opts": [
+    "Pris per besök",
+    "Fast avgift",
+    "Antal besök",
+    "Totalpris"
+   ],
+   "ans": 1,
+   "exp": "Talet utan x är fast."
+  },
+  {
+   "id": "n1q22",
+   "c": "alg-tolka",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Gym: 200 + 50x kr. Vad är x?",
+   "opts": [
+    "Kronor",
+    "Antal besök",
+    "Månader",
+    "Avgiften"
+   ],
+   "ans": 1,
+   "exp": "x är det som varierar."
+  },
+  {
+   "id": "n1q23",
+   "c": "alg-tolka",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Taxi kostar 45 + 12x kr, x = km. Vad kostar 10 km?",
+   "acc": [
+    "165",
+    "165 kr"
+   ],
+   "exp": "45 + 120."
+  },
+  {
+   "id": "n1q24",
+   "c": "alg-tolka",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket uttryck passar: 30 kr i startavgift och 8 kr per minut?",
+   "opts": [
+    "8 + 30x",
+    "30 + 8x",
+    "38x",
+    "30x + 8x"
+   ],
+   "ans": 1,
+   "exp": "Fast + per minut · x."
+  },
+  {
+   "id": "n1q25",
+   "c": "ekv-vad",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket är en ekvation?",
+   "opts": [
+    "3x + 2",
+    "4x − 7 = 21",
+    "5 + 6",
+    "x²"
+   ],
+   "ans": 1,
+   "exp": "En ekvation har ett likhetstecken."
+  },
+  {
+   "id": "n1q26",
+   "c": "ekv-vad",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Är x = 6 lösning till 2x + 3 = 15?",
+   "opts": [
+    "Ja",
+    "Nej"
+   ],
+   "ans": 0,
+   "exp": "2 · 6 + 3 = 15."
+  },
+  {
+   "id": "n1q27",
+   "c": "ekv-vad",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Är x = 4 lösning till 3x − 1 = 10?",
+   "opts": [
+    "Ja",
+    "Nej"
+   ],
+   "ans": 1,
+   "exp": "3 · 4 − 1 = 11."
+  },
+  {
+   "id": "n1q28",
+   "c": "ekv-steg",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 4x − 7 = 21",
+   "acc": [
+    "7",
+    "x=7",
+    "x = 7"
+   ],
+   "exp": "4x = 28."
+  },
+  {
+   "id": "n1q29",
+   "c": "ekv-steg",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 3x + 5 = 20",
+   "acc": [
+    "5",
+    "x=5",
+    "x = 5"
+   ],
+   "exp": "3x = 15."
+  },
+  {
+   "id": "n1q30",
+   "c": "ekv-steg",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 6x − 4 = 32",
+   "acc": [
+    "6",
+    "x=6",
+    "x = 6"
+   ],
+   "exp": "6x = 36."
+  },
+  {
+   "id": "n1q31",
+   "c": "ekv-steg",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Första steget för att lösa 4x − 7 = 21?",
+   "opts": [
+    "Dela med 4",
+    "Lägg till 7 på båda sidor",
+    "Dra bort 21",
+    "Gånger 7"
+   ],
+   "ans": 1,
+   "exp": "Plus/minus först."
+  },
+  {
+   "id": "n1q32",
+   "c": "ekv-delat",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös x/3 + 2 = 6",
+   "acc": [
+    "12",
+    "x=12",
+    "x = 12"
+   ],
+   "exp": "x/3 = 4."
+  },
+  {
+   "id": "n1q33",
+   "c": "ekv-delat",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös x/5 − 1 = 3",
+   "acc": [
+    "20",
+    "x=20",
+    "x = 20"
+   ],
+   "exp": "x/5 = 4."
+  },
+  {
+   "id": "n1q34",
+   "c": "ekv-delat",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös x/4 = 9",
+   "acc": [
+    "36",
+    "x=36",
+    "x = 36"
+   ],
+   "exp": "Gånger 4."
+  },
+  {
+   "id": "n1q35",
+   "c": "ekv-bada",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 5x + 3 = 2x + 12",
+   "acc": [
+    "3",
+    "x=3",
+    "x = 3"
+   ],
+   "exp": "3x = 9."
+  },
+  {
+   "id": "n1q36",
+   "c": "ekv-bada",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 7x − 4 = 3x + 8",
+   "acc": [
+    "3",
+    "x=3",
+    "x = 3"
+   ],
+   "exp": "4x = 12."
+  },
+  {
+   "id": "n1q37",
+   "c": "ekv-bada",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 4x + 10 = x + 25",
+   "acc": [
+    "5",
+    "x=5",
+    "x = 5"
+   ],
+   "exp": "3x = 15."
+  },
+  {
+   "id": "n1q38",
+   "c": "ekv-bada",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Första steget i 5x + 3 = 2x + 12?",
+   "opts": [
+    "Dra bort 2x på båda sidor",
+    "Dela med 5",
+    "Lägg till 3",
+    "Gånger 2"
+   ],
+   "ans": 0,
+   "exp": "Samla x på en sida."
+  },
+  {
+   "id": "n1q39",
+   "c": "ekv-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 2(x + 3) = 20",
+   "acc": [
+    "7",
+    "x=7",
+    "x = 7"
+   ],
+   "exp": "x + 3 = 10."
+  },
+  {
+   "id": "n1q40",
+   "c": "ekv-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 3(x − 2) = 15",
+   "acc": [
+    "7",
+    "x=7",
+    "x = 7"
+   ],
+   "exp": "x − 2 = 5."
+  },
+  {
+   "id": "n1q41",
+   "c": "ekv-parentes",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lös 4(x + 1) = 2x + 12",
+   "acc": [
+    "4",
+    "x=4",
+    "x = 4"
+   ],
+   "exp": "4x + 4 = 2x + 12 → 2x = 8."
+  },
+  {
+   "id": "n1q42",
+   "c": "ekv-text",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Summan av tre tal i följd är 48. Vilket är det minsta?",
+   "acc": [
+    "15"
+   ],
+   "exp": "3x + 3 = 48."
+  },
+  {
+   "id": "n1q43",
+   "c": "ekv-text",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Lisa är 3 år äldre än Omar. Tillsammans är de 31. Hur gammal är Omar?",
+   "acc": [
+    "14"
+   ],
+   "exp": "2x + 3 = 31."
+  },
+  {
+   "id": "n1q44",
+   "c": "ekv-text",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Ett tal gånger 4 minus 6 blir 30. Vilken ekvation?",
+   "opts": [
+    "4 − 6x = 30",
+    "4x − 6 = 30",
+    "4(x − 6) = 30",
+    "x − 24 = 30"
+   ],
+   "ans": 1,
+   "exp": "Talet x, gånger 4, minus 6."
+  },
+  {
+   "id": "n1q45",
+   "c": "ekv-text",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Ett tal gånger 4 minus 6 blir 30. Vilket är talet?",
+   "acc": [
+    "9"
+   ],
+   "exp": "4x = 36."
+  },
+  {
+   "id": "n1q46",
+   "c": "monster",
+   "lvl": "G",
+   "type": "txt",
+   "q": "4, 7, 10 … Hur många stickor i figur 4?",
+   "acc": [
+    "13"
+   ],
+   "exp": "Ökar med 3."
+  },
+  {
+   "id": "n1q47",
+   "c": "monster",
+   "lvl": "G",
+   "type": "mc",
+   "q": "4, 7, 10 … Vilken formel?",
+   "opts": [
+    "n + 3",
+    "3n + 1",
+    "4n",
+    "3n + 4"
+   ],
+   "ans": 1,
+   "exp": "Ökar 3, justera med 1."
+  },
+  {
+   "id": "n1q48",
+   "c": "monster",
+   "lvl": "G",
+   "type": "mc",
+   "q": "5, 9, 13 … Vilken formel?",
+   "opts": [
+    "4n + 1",
+    "5n",
+    "n + 4",
+    "4n + 5"
+   ],
+   "ans": 0,
+   "exp": "Ökar 4: 4 · 1 + 1 = 5."
+  },
+  {
+   "id": "n1q49",
+   "c": "monster",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Formeln är 3n + 1. Hur många i figur 20?",
+   "acc": [
+    "61"
+   ],
+   "exp": "60 + 1."
+  },
+  {
+   "id": "n1q50",
+   "c": "monster-bak",
+   "lvl": "G",
+   "type": "txt",
+   "q": "3n + 1 = 100. Vilken figur?",
+   "acc": [
+    "33"
+   ],
+   "exp": "3n = 99."
+  },
+  {
+   "id": "n1q51",
+   "c": "monster-bak",
+   "lvl": "G",
+   "type": "txt",
+   "q": "4n + 1 = 81. Vilken figur?",
+   "acc": [
+    "20"
+   ],
+   "exp": "4n = 80."
+  },
+  {
+   "id": "n1q52",
+   "c": "monster-bak",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Formeln är 2n + 3. Kan en figur ha 50 stickor?",
+   "opts": [
+    "Ja, figur 23,5",
+    "Nej, n blir inte ett heltal",
+    "Ja, figur 25",
+    "Ja, figur 24"
+   ],
+   "ans": 1,
+   "exp": "2n = 47 ger n = 23,5."
+  },
+  {
+   "id": "n1q53",
+   "c": "formel",
+   "lvl": "G",
+   "type": "txt",
+   "q": "s = v · t. Hur långt kommer du på 2,5 h i 80 km/h? (km)",
+   "acc": [
+    "200",
+    "200 km"
+   ],
+   "exp": "80 · 2,5."
+  },
+  {
+   "id": "n1q54",
+   "c": "formel",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Hur lång tid tar 240 km i 80 km/h? (h)",
+   "acc": [
+    "3",
+    "3 h"
+   ],
+   "exp": "240 / 80."
+  },
+  {
+   "id": "n1q55",
+   "c": "formel",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Arean av en rektangel är 48 cm² och basen 6 cm. Höjden? (cm)",
+   "acc": [
+    "8",
+    "8 cm"
+   ],
+   "exp": "48 / 6."
+  },
+  {
+   "id": "n1q56",
+   "c": "formel",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Hur skriver du tiden om s = v · t?",
+   "opts": [
+    "t = s · v",
+    "t = s / v",
+    "t = v / s",
+    "t = s − v"
+   ],
+   "ans": 1,
+   "exp": "Dela båda sidor med v."
+  },
+  {
+   "id": "n1q57",
+   "c": "np-redovisa",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad ger poäng på D-delen även om svaret blir fel?",
+   "opts": [
+    "Inget",
+    "Tydlig uträkning och metod",
+    "Snygg handstil",
+    "Att skriva fort"
+   ],
+   "ans": 1,
+   "exp": "Metoden ger delpoäng."
+  },
+  {
+   "id": "n1q58",
+   "c": "np-redovisa",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vad ska alltid finnas med i svaret?",
+   "opts": [
+    "Enhet",
+    "Färg",
+    "Datum",
+    "Figur"
+   ],
+   "ans": 0,
+   "exp": "Svar med enhet, t.ex. 235 kr."
+  },
+  {
+   "id": "n1q59",
+   "c": "np-redovisa",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilket är bäst redovisat?",
+   "opts": [
+    "235",
+    "4200/28+85",
+    "Pris per elev: 4 200 / 28 = 150 kr. 150 + 85 = 235 kr. Svar: 235 kr",
+    "Ungefär 200"
+   ],
+   "ans": 2,
+   "exp": "Ord, uträkning och svar med enhet."
+  },
+  {
+   "id": "n1q60",
+   "c": "np-borja",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Du förstår inte uppgiften. Vad gör du?",
+   "opts": [
+    "Lämnar tomt",
+    "Skriver det du vet, ritar eller prövar med ett tal",
+    "Gissar ett tal",
+    "Går vidare och kommer aldrig tillbaka"
+   ],
+   "ans": 1,
+   "exp": "Påbörjad lösning ger delpoäng."
+  },
+  {
+   "id": "n1q61",
+   "c": "np-borja",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Ett bra sätt att hitta när två priser är lika om du fastnar?",
+   "opts": [
+    "Gissa",
+    "Gör en tabell och pröva 1, 2, 3 …",
+    "Strunta i det",
+    "Räkna bara ett av dem"
+   ],
+   "ans": 1,
+   "exp": "Tabell fungerar alltid."
+  },
+  {
+   "id": "n1q62",
+   "c": "np-rimlig",
+   "lvl": "G",
+   "type": "mc",
+   "q": "5 000 kr med 1,5 % ränta i 3 år. Vilket svar är rimligt?",
+   "opts": [
+    "16 875 kr",
+    "5 228 kr",
+    "500 kr",
+    "50 000 kr"
+   ],
+   "ans": 1,
+   "exp": "Lite mer än 5 000."
+  },
+  {
+   "id": "n1q63",
+   "c": "np-rimlig",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Ett överslag för 48 · 21?",
+   "opts": [
+    "50 · 20 = 1 000",
+    "40 · 20 = 800",
+    "48 + 21 = 69",
+    "5 · 2 = 10"
+   ],
+   "ans": 0,
+   "exp": "Runda tal."
+  },
+  {
+   "id": "n1q64",
+   "c": "np-rimlig",
+   "lvl": "G",
+   "type": "mc",
+   "q": "En elev får att en dörr är 21 m hög. Vad har troligen hänt?",
+   "opts": [
+    "Inget",
+    "Enheten eller decimalen blev fel, cirka 2,1 m",
+    "Dörren är stor",
+    "Rätt svar"
+   ],
+   "ans": 1,
+   "exp": "En dörr är ungefär 2 m."
+  }
+ ],
+ "boss": [
+  {
+   "id": "n1b1",
+   "lvl": "G",
+   "c": "ekv-bada",
+   "q": "Lös ekvationerna och kontrollera varje svar: a) 3x + 8 = 29 b) 5x − 4 = 2x + 11 c) 2(x − 1) = 14",
+   "facit": "a) 3x = 21, x = 7 (3·7+8 = 29). b) 3x = 15, x = 5 (25−4 = 21 = 10+11). c) x − 1 = 7, x = 8 (2·7 = 14).",
+   "check": [
+    "a) x = 7 med kontroll",
+    "b) x = 5 med kontroll",
+    "c) x = 8 med kontroll"
+   ]
+  },
+  {
+   "id": "n1b2",
+   "lvl": "G",
+   "c": "monster",
+   "q": "Figur 1 har 5 stickor, figur 2 har 9 och figur 3 har 13. a) Hur många har figur 4? b) Skriv en formel för figur n. c) Vilken figur har 81 stickor?",
+   "facit": "a) 17. b) 4n + 1. c) 4n + 1 = 81 → n = 20.",
+   "check": [
+    "a) 17",
+    "b) 4n + 1",
+    "c) figur 20 med ekvation"
+   ]
+  },
+  {
+   "id": "n1b3",
+   "lvl": "G",
+   "c": "alg-stalla",
+   "q": "Bio: kort A kostar 100 kr/månad + 40 kr per film. Kort B kostar 70 kr per film. a) Skriv ett uttryck för varje kort. b) När kostar de lika? c) Vilket lönar sig för 5 filmer i månaden?",
+   "facit": "a) A: 100 + 40x, B: 70x. b) 100 + 40x = 70x → 30x = 100 → x ≈ 3,3, alltså mellan 3 och 4 filmer. c) 5 filmer: A 300 kr, B 350 kr → A.",
+   "check": [
+    "Båda uttrycken",
+    "Ekvation och svar ca 3,3",
+    "A lönar sig, med båda priserna"
+   ]
+  },
+  {
+   "id": "n1b4",
+   "lvl": "H",
+   "c": "ekv-text",
+   "q": "Summan av tre tal som följer på varandra är 96. Vilka är talen? Visa med en ekvation.",
+   "facit": "x + x + 1 + x + 2 = 96 → 3x + 3 = 96 → x = 31. Talen 31, 32, 33.",
+   "check": [
+    "Uttryck med x",
+    "Ekvationen löst",
+    "Rätt tre tal"
+   ]
+  }
+ ],
+ "test": {
+  "part1": [
+   "pi1",
+   "pi2",
+   "pi13",
+   "pi14",
+   "pi15",
+   "pi16",
+   "pi17",
+   "pi18",
+   "pi21",
+   "pi24",
+   "pi25",
+   "pi26"
+  ],
+  "part2": [
+   "pi3",
+   "pi4",
+   "pi19",
+   "pi20",
+   "pi22",
+   "pi23",
+   "pi27",
+   "pi30"
+  ],
+  "open": []
+ },
+ "paper": {
+  "intro": "Söndagsprov i NP-stil, cirka 40 minuter. Del B utan räknare (15 min), del D med räknare (25 min). Skriv på papper, numrera svaren och visa uträkning på del D. Lämna till en förälder.",
+  "parts": [
+   {
+    "id": "B",
+    "title": "Utan räknare",
+    "mins": 15,
+    "calc": false,
+    "items": [
+     {
+      "id": "B1",
+      "q": "Förenkla 4x + 3 − x + 5"
+     },
+     {
+      "id": "B2",
+      "q": "Beräkna 2a + 3b om a = 5 och b = −2"
+     },
+     {
+      "id": "B3",
+      "q": "Multiplicera in: 4(2x − 3)"
+     },
+     {
+      "id": "B4",
+      "q": "Lös ekvationen 3x + 8 = 29"
+     },
+     {
+      "id": "B5",
+      "q": "Lös ekvationen 5x − 4 = 2x + 11"
+     },
+     {
+      "id": "B6",
+      "q": "Lös ekvationen 2(x − 1) = 14"
+     },
+     {
+      "id": "B7",
+      "q": "Hur många procent är 15 av 60?"
+     },
+     {
+      "id": "B8",
+      "q": "y = 2x − 5. Vad är y när x = 4? Vad är k och m?"
+     },
+     {
+      "id": "B9",
+      "q": "Efter en höjning med 20 % kostar en vara 240 kr. Vad kostade den innan?"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "title": "Med räknare, visa uträkning",
+    "mins": 25,
+    "calc": true,
+    "items": [
+     {
+      "id": "D1",
+      "q": "Figur 1 har 5 stickor, figur 2 har 9, figur 3 har 13. a) Hur många har figur 4? b) Skriv en formel för figur n. c) Vilken figur har 81 stickor? Visa hur du får fram svaret."
+     },
+     {
+      "id": "D2",
+      "q": "Bio: kort A kostar 100 kr/månad + 40 kr per film. Kort B kostar 70 kr per film. a) Skriv ett uttryck för varje kort. b) Efter hur många filmer kostar de ungefär lika? c) Vilket kort lönar sig för den som ser 5 filmer i månaden? Motivera."
+     },
+     {
+      "id": "D3",
+      "q": "En klass med 28 elever åker på utflykt. Bussen kostar 4 200 kr totalt och inträdet är 85 kr per elev. Vad blir kostnaden per elev? Redovisa."
+     },
+     {
+      "id": "D4",
+      "q": "Summan av tre tal som följer på varandra är 96. Vilka är talen? Lös med en ekvation."
+     }
+    ]
+   }
+  ]
+ }
+}
