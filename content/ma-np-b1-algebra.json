@@ -29,13 +29,6 @@
    ]
   },
   {
-   "date": "2026-12-27",
-   "label": "Sön 27/12",
-   "items": [
-    "Söndagsprov (övningsprov)"
-   ]
-  },
-  {
    "date": "2026-12-28",
    "label": "Mån 28/12",
    "items": [
@@ -48,7 +41,8 @@
    "label": "Tis 29/12",
    "items": [
     "Pass 5a: mönster och NP-teknik",
-    "Pass 5b: rimlighet och formler"
+    "Pass 5b: rimlighet och formler",
+    "Söndagsprov (övningsprov)"
    ]
   },
   {
