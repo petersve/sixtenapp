@@ -71,6 +71,33 @@
  ],
  "cards": [
   {
+   "id": "rep-baklanges",
+   "lvl": "G",
+   "t": "Repetition söndagsprovet",
+   "q": "Efter en höjning med 20 % kostar en vara 240 kr. Vad kostade den innan? (B9 på söndagsprovet)",
+   "a": "Priset innan · 1,2 = 240. Dela: 240 / 1,2 = 200 kr. Kontroll: 200 · 1,2 = 240 ✓.",
+   "why": "Du räknade 240 · 0,8 = 192. Men de 20 % räknades på det GAMLA priset, inte på 240. Regel: pris efter höjning → dela med förändringsfaktorn. Kontrollera alltid baklänges.",
+   "ex": "Efter +25 % kostar det 500 kr → 500 / 1,25 = 400 kr. Efter −10 % kostar det 450 kr → 450 / 0,9 = 500 kr."
+  },
+  {
+   "id": "rep-km",
+   "lvl": "G",
+   "t": "Repetition söndagsprovet",
+   "q": "y = 2x − 5. Vad är y när x = 4? Vad är k och m? (B8 på söndagsprovet)",
+   "a": "y = 2 · 4 − 5 = 3. k = 2 (talet FRAMFÖR x). m = −5 (talet UTAN x).",
+   "why": "Du skrev m = 8 och k = −5. k sitter alltid ihop med x, m står ensamt. Fråga dig: vilket tal står framför x? Det är k.",
+   "ex": "y = −3x + 7: k = −3, m = 7. y = x − 2: k = 1, m = −2."
+  },
+  {
+   "id": "rep-text",
+   "lvl": "G",
+   "t": "Repetition söndagsprovet",
+   "q": "Bio: kort A 100 kr/månad + 40 kr per film. Skriv uttrycket. Och: tre tal i följd har summan 96, vilka? (D2 och D4)",
+   "a": "A = 100 + 40x: talet som betalas per film står framför x, det fasta står ensamt. Tal i följd: x + (x + 1) + (x + 2) = 96 → 3x + 3 = 96 → x = 31. Talen 31, 32, 33.",
+   "why": "Du skrev 100x + 40, alltså 100 kr per film. Och 40 + 40 + 16 är inte tal i följd. Låt x vara det okända och skriv allt med x innan du räknar.",
+   "ex": "Taxi 45 kr + 12 kr/km → 45 + 12x. Två tal i följd med summan 41 → x + x + 1 = 41 → 20 och 21."
+  },
+  {
    "id": "alg-forenkla",
    "lvl": "G",
    "t": "Algebra",
@@ -2235,9 +2262,230 @@
    ],
    "ans": 1,
    "exp": "3 gånger ett heltal."
+  },
+  {
+   "id": "n1q115",
+   "c": "rep-baklanges",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter en höjning med 20 % kostar en vara 240 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "200",
+    "200 kr"
+   ],
+   "exp": "240 / 1,2 = 200."
+  },
+  {
+   "id": "n1q116",
+   "c": "rep-baklanges",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilken uträkning ger priset innan om 240 kr är priset efter +20 %?",
+   "opts": [
+    "240 · 0,8",
+    "240 / 1,2",
+    "240 · 1,2",
+    "240 − 20"
+   ],
+   "ans": 1,
+   "exp": "Dela med förändringsfaktorn."
+  },
+  {
+   "id": "n1q117",
+   "c": "rep-baklanges",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter +25 % kostar en tröja 500 kr. Vad kostade den innan? (kr)",
+   "acc": [
+    "400",
+    "400 kr"
+   ],
+   "exp": "500 / 1,25."
+  },
+  {
+   "id": "n1q118",
+   "c": "rep-baklanges",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Efter 10 % rabatt kostar en jacka 450 kr. Ordinarie pris? (kr)",
+   "acc": [
+    "500",
+    "500 kr"
+   ],
+   "exp": "450 / 0,9."
+  },
+  {
+   "id": "n1q119",
+   "c": "rep-baklanges",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Hur kontrollerar du att 200 kr är rätt om priset efter +20 % är 240 kr?",
+   "opts": [
+    "200 · 0,8",
+    "200 · 1,2 = 240",
+    "240 − 200",
+    "Det går inte"
+   ],
+   "ans": 1,
+   "exp": "Räkna framåt igen."
+  },
+  {
+   "id": "n1q120",
+   "c": "rep-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = 2x − 5. Vad är y när x = 4?",
+   "acc": [
+    "3"
+   ],
+   "exp": "8 − 5."
+  },
+  {
+   "id": "n1q121",
+   "c": "rep-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = 2x − 5. Vad är k?",
+   "acc": [
+    "2"
+   ],
+   "exp": "Talet framför x."
+  },
+  {
+   "id": "n1q122",
+   "c": "rep-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = 2x − 5. Vad är m?",
+   "acc": [
+    "-5",
+    "−5"
+   ],
+   "exp": "Talet utan x."
+  },
+  {
+   "id": "n1q123",
+   "c": "rep-km",
+   "lvl": "G",
+   "type": "mc",
+   "q": "y = −3x + 7. Vilket är rätt?",
+   "opts": [
+    "k = 7, m = −3",
+    "k = −3, m = 7",
+    "k = 3, m = 7",
+    "k = −3, m = −7"
+   ],
+   "ans": 1,
+   "exp": "k framför x."
+  },
+  {
+   "id": "n1q124",
+   "c": "rep-km",
+   "lvl": "G",
+   "type": "txt",
+   "q": "y = x − 2. Vad är k?",
+   "acc": [
+    "1"
+   ],
+   "exp": "x betyder 1 · x."
+  },
+  {
+   "id": "n1q125",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Kort A: 100 kr/månad + 40 kr per film. Vilket uttryck?",
+   "opts": [
+    "100x + 40",
+    "100 + 40x",
+    "140x",
+    "40 + 100"
+   ],
+   "ans": 1,
+   "exp": "Per film framför x."
+  },
+  {
+   "id": "n1q126",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Kort B: 70 kr per film, ingen avgift. Uttryck?",
+   "opts": [
+    "70 + x",
+    "70x",
+    "x / 70",
+    "70"
+   ],
+   "ans": 1,
+   "exp": "Bara per film."
+  },
+  {
+   "id": "n1q127",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "txt",
+   "q": "100 + 40x = 70x. Vad är x? (avrunda till en decimal)",
+   "acc": [
+    "3,3",
+    "3.3"
+   ],
+   "exp": "100 = 30x."
+  },
+  {
+   "id": "n1q128",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilken motivering ger poäng för 'kort A lönar sig vid 5 filmer'?",
+   "opts": [
+    "A är bäst",
+    "A: 300 kr, B: 350 kr, alltså A",
+    "A har avgift",
+    "Gissning"
+   ],
+   "ans": 1,
+   "exp": "Båda priserna måste stå med."
+  },
+  {
+   "id": "n1q129",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "txt",
+   "q": "Tre tal i följd har summan 96. Vilket är det minsta?",
+   "acc": [
+    "31"
+   ],
+   "exp": "3x + 3 = 96."
+  },
+  {
+   "id": "n1q130",
+   "c": "rep-text",
+   "lvl": "G",
+   "type": "mc",
+   "q": "Vilken ekvation passar 'tre tal i följd har summan 96'?",
+   "opts": [
+    "x + x + x = 96",
+    "x + (x + 1) + (x + 2) = 96",
+    "3 · 96 = x",
+    "40 + 40 + 16 = 96"
+   ],
+   "ans": 1,
+   "exp": "Talen ökar med 1."
   }
  ],
  "boss": [
+  {
+   "id": "n1b11",
+   "lvl": "G",
+   "c": "rep-text",
+   "q": "Skriv på papper, som en perfekt NP-lösning: Bio – kort A kostar 100 kr/månad + 40 kr per film, kort B 70 kr per film. a) Skriv ett uttryck för varje kort. b) När kostar de lika? c) Vilket lönar sig vid 5 filmer? Motivera.",
+   "facit": "a) A: 100 + 40x, B: 70x. b) 100 + 40x = 70x → 100 = 30x → x ≈ 3,3. Tabell: 3 filmer A 220 / B 210, 4 filmer A 260 / B 280 → lika mellan 3 och 4. c) A: 100 + 200 = 300 kr, B: 350 kr → A lönar sig, 50 kr billigare.",
+   "check": [
+    "a) Fasta avgiften står ensam, per film framför x",
+    "b) Ekvation eller tabell, svar 3–4 filmer",
+    "c) Båda priserna och svar med enhet"
+   ]
+  },
   {
    "id": "n1b1",
    "lvl": "G",
