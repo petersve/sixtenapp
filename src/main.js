@@ -57,8 +57,10 @@ function streak() { const days = new Set(S.sessions.map(s => s.d)); let n = 0; c
 // Regler från 30/10: första passet per ämne och dag är det som räknas (även om det avbryts),
 // minst 6 minuter och minst 60 % rätt på frågorna appen rättar. Bossen rättar man själv och räknas inte i procenten.
 /* Antal räknade pass som får göras idag i modulen: 1, 2 om eleven ligger efter, eller fler om planen har flera pass idag (t.ex. inför omtenta). Försöken skalar med. */
-function passesAllowedToday() { if (!MOD) return 1; const ev = planState().ev; const planned = ev.filter(i => i.moduleId === MOD.id && i.kind === 'pass' && i.date === today()).length; return Math.max(backlog(ev, MOD.id, today()) > 0 ? 2 : 1, planned); }
-function attemptsAllowedToday() { return MAX_ATTEMPTS + Math.max(0, passesAllowedToday() - (MOD && backlog(planState().ev, MOD.id, today()) > 0 ? 2 : 1)); }
+/* Räknade pass idag: dagens planerade pass (minst 1) + upp till CATCHUP_PER_DAY extra om eleven har missade pass att ta igen. */
+const CATCHUP_PER_DAY = 3;
+function passesAllowedToday() { if (!MOD) return 1; const ev = planState().ev; const planned = ev.filter(i => i.moduleId === MOD.id && i.kind === 'pass' && i.date === today()).length; return Math.max(1, planned) + Math.min(CATCHUP_PER_DAY, backlog(ev, MOD.id, today())); }
+function attemptsAllowedToday() { return MAX_ATTEMPTS + Math.max(0, passesAllowedToday() - 1); }
 function passVerdict(type, secs, auto) {
   if (today() < RULES_V2_FROM) return { counted: type === 'pass' && (!auto.total || auto.score / auto.total >= PASS_MIN), why: type === 'pass' && auto.total && auto.score / auto.total < PASS_MIN ? 'low' : '' };
   const todays = S.sessions.filter(x => x.d === today() && x.type === 'pass'); /* avbrutna pass räknas inte som försök */
